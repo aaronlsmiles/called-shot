@@ -1,0 +1,10 @@
+The clip was asked for this motion: "The action implied by the drawing continues in one fast, committed burst of motion, then settles." Does the clip do it?
+5 = yes, fully · 1 = no, not at all
+
+1. No: the implied action doesn't happen (still, idle movement only, or something else)
+2. Barely: small or hesitant, not a burst
+3. Partly
+4. Mostly: a burst, a little weak or incomplete
+5. Yes: one fast, committed burst
+
+Rate only this motion. How the clip looks, and anything else that changes, is not being asked about.

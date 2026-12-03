@@ -1,0 +1,12 @@
+2. “Apart from the movement itself, is this the same original image throughout?”
+5 = yes, unchanged at every point · 1 = no, it became a different picture
+
+1. No: it became a different picture
+2. Mostly not: much of it is different
+3. Half and half
+4. Mostly: small things change
+5. Yes: nothing has been added, removed or replaced
+
+Anything added, removed or replaced counts as a change, even if the setting looks identical — a clip that adds a person to an empty landscape is not the same image.
+
+Action already in the drawing doesn't count. If the original shows glass shattering, a figure mid-leap, or cloth blowing, then that action carrying on is the animation working — not a change. Count only things the original never contained: a new person, vehicle, object or lettering.

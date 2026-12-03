@@ -1,0 +1,12 @@
+1. “Does this clip still look like a hand-drawn black-and-white ink picture, all the way through?”
+5 = yes, completely · 1 = no, not at all
+
+1. No: it stops looking hand-drawn — photographic, painted, or mechanically rendered
+2. Mostly not
+3. Half and half
+4. Mostly: a few frames slip
+5. Yes: every frame could be a drawn panel
+
+Ink can stop looking hand-drawn without becoming photographic. Look for marks that no one drawing by hand would make: contours gone soft or blurred, edges that fade instead of ending crisply, lines that smear, warp or run together in ways a pen or brush would not, or shading that has turned into a smooth gradient instead of line or tone. Clean, even linework, flat solid blacks and regular screentone are normal in manga and are not, by themselves, a departure.
+
+A slight overall shift in paper tone or brightness belongs here, mildly — a 4 rather than a 5. It is not a question-2 change.

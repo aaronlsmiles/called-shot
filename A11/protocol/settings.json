@@ -1,0 +1,196 @@
+{
+ "frozen_arm": "medium_3000_g5000",
+ "frozen_arm_note": "the run sends only this arm (called_shot/run.py refuses any other): medium_3000 with Google's cap at 5,000, by the protocol's rule for Google (section 2); draft, medium and medium_3000 were the smoke test's arms and are kept so its reports can be re-read, never sent in the run",
+ "anthropic": {
+  "model": "claude-fable-5-2",
+  "price_usd_per_mtok": {
+   "batch": {
+    "in": 4.0,
+    "out": 20.0
+   },
+   "standard": {
+    "in": 8.0,
+    "out": 40.0
+   }
+  },
+  "price_source": "https://platform.claude.com/docs/en/about-claude/pricing (Claude Fable 5.2, model pricing and batch processing tables), read 2026-11-30",
+  "max_batch_bytes": 230000000,
+  "max_batch_bytes_source": "256 MB or 100,000 requests per batch, less 10%: https://platform.claude.com/docs/en/build-with-claude/batch-processing, read 2026-11-30",
+  "arms": {
+   "draft": {
+    "route": "batch",
+    "effort": "low",
+    "cap": 2500
+   },
+   "medium": {
+    "route": "batch",
+    "effort": "medium",
+    "cap": 16000
+   },
+   "medium_3000": {
+    "route": "batch",
+    "effort": "medium",
+    "cap": 3000
+   },
+   "medium_3000_g5000": {
+    "route": "batch",
+    "effort": "medium",
+    "cap": 3000
+   }
+  },
+  "key_limit_usd": 30
+ },
+ "openai": {
+  "model": "gpt-6.2-astra",
+  "price_usd_per_mtok": {
+   "batch": {
+    "in": 4.0,
+    "out": 20.0
+   },
+   "standard": {
+    "in": 8.0,
+    "out": 40.0
+   }
+  },
+  "price_source": "https://developers.openai.com/api/docs/models/gpt-6.2-astra (standard 8 / 40; batch is 50% of standard), read 2026-11-30",
+  "max_batch_bytes": 180000000,
+  "max_batch_bytes_source": "200 MB or 50,000 requests per batch file, less 10%: https://developers.openai.com/api/docs/guides/batch, read 2026-11-30",
+  "arms": {
+   "draft": {
+    "route": "batch",
+    "effort": "low",
+    "cap": 2500,
+    "detail": "high"
+   },
+   "medium": {
+    "route": "batch",
+    "effort": "medium",
+    "cap": 16000,
+    "detail": "high"
+   },
+   "medium_3000": {
+    "route": "batch",
+    "effort": "medium",
+    "cap": 3000,
+    "detail": "high"
+   },
+   "medium_3000_g5000": {
+    "route": "batch",
+    "effort": "medium",
+    "cap": 3000,
+    "detail": "high"
+   }
+  },
+  "key_limit_usd": 25
+ },
+ "google": {
+  "model": "gemini-4-carbon",
+  "price_usd_per_mtok": {
+   "batch": {
+    "in": 2.0,
+    "out": 10.0
+   },
+   "standard": {
+    "in": 4.0,
+    "out": 20.0
+   }
+  },
+  "price_source": "https://aistudio.google.com/docs/pricing (Gemini 4 Carbon; the rate from 2026-12-01, output includes thinking tokens), read 2026-11-30",
+  "max_batch_bytes": 1800000000,
+  "max_batch_bytes_source": "2 GB input file (inline requests are limited to 20 MB), less 10%: https://aistudio.google.com/docs/batch-api, read 2026-11-30",
+  "arms": {
+   "draft": {
+    "route": "batch",
+    "thinking_level": "LOW",
+    "cap": 2500,
+    "media_resolution": "high",
+    "seed_by_pass": {
+     "1": 20261130,
+     "2": 20261201
+    }
+   },
+   "medium": {
+    "route": "batch",
+    "thinking_level": "MEDIUM",
+    "cap": 16000,
+    "media_resolution": "high",
+    "seed_by_pass": {
+     "1": 20261130,
+     "2": 20261201
+    }
+   },
+   "medium_3000": {
+    "route": "batch",
+    "thinking_level": "MEDIUM",
+    "cap": 3000,
+    "media_resolution": "high",
+    "seed_by_pass": {
+     "1": 20261130,
+     "2": 20261201
+    }
+   },
+   "medium_3000_g5000": {
+    "route": "batch",
+    "thinking_level": "MEDIUM",
+    "cap": 5000,
+    "media_resolution": "high",
+    "seed_by_pass_and_attempt": {
+     "1": {
+      "1": 20261130,
+      "2": 20261131,
+      "3": 20261132
+     },
+     "2": {
+      "1": 20261201,
+      "2": 20261202,
+      "3": 20261203
+     }
+    }
+   }
+  },
+  "key_limit_usd": 30,
+  "key_limit_note": "Google's prepaid credit has auto-reload on (the operator, 2 Dec 2026), so it has no hard cap of its own; 30 is the harness's own limit, above two full-cap passes at 5,000 (about $29)"
+ },
+ "xai": {
+  "model": "grok-4.7",
+  "price_usd_per_mtok": {
+   "batch": {
+    "in": 1.6,
+    "out": 4.8
+   },
+   "standard": {
+    "in": 2.0,
+    "out": 6.0
+   }
+  },
+  "price_source": "https://docs.x.ai/developers/models/grok-4.7 (prompts under 200k tokens: 2.00 / 6.00; batch is a 20% discount), read 2026-11-30; the free model metadata GET agrees on the standard rate",
+  "max_batch_bytes": 180000000,
+  "max_batch_bytes_source": "200 MB or 50,000 requests per JSONL batch file, less 10%: https://docs.x.ai/developers/advanced-api-usage/batch-api, read 2026-11-30; each add-requests call is held under 22 MB (the page's limit is 25 MB per request)",
+  "add_requests_max_bytes": 22000000,
+  "arms": {
+   "draft": {
+    "route": "batch",
+    "effort": "medium",
+    "cap": 500,
+    "uncapped_reasoning_allowance_tokens": 4000
+   },
+   "medium_3000": {
+    "route": "batch",
+    "effort": "medium",
+    "cap": 500,
+    "uncapped_reasoning_allowance_tokens": 4000
+   },
+   "medium_3000_g5000": {
+    "route": "batch",
+    "effort": "medium",
+    "cap": 500,
+    "uncapped_reasoning_allowance_tokens": 4000
+   }
+  },
+  "notes": "cap bounds the answer only; reasoning is uncapped, so estimate_usd adds uncapped_reasoning_allowance_tokens and is not a ceiling; the smoke tests measured 61 to 1,638 reasoning tokens a call at medium (eight calls), so the 4,000 allowance is an estimate with room, not a bound",
+  "key_limit_usd": 15,
+  "key_limit_note": "the prepaid credit on the key is xAI's hard limit: $10 bought, plus $5 the operator agreed to add (2 Dec 2026) so that pass 2 fits after a heavy pass 1; pass 2 is not sent until the $5 is on the key"
+ },
+ "stage0_stop_gbp": 55,
+ "gbp_usd_for_stop": 1.25
+}

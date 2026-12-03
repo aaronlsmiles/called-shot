@@ -1,0 +1,5 @@
+Each screen shows an original image (left) and a 5-second clip made from it (right, plays on loop). You answer one question about each clip.
+
+Every clip was asked for the same motion, quoted in the question. Rate how fully the clip carries it out.
+
+Go with your eye. There are no right answers.

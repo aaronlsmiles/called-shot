@@ -1,0 +1,1 @@
+Each screen shows an original still image (left) and a 5-second animated clip made from it (right, plays on loop). You answer two questions about each clip.

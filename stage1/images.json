@@ -1,0 +1,3550 @@
+{
+ "ffmpeg": "ffmpeg version 9.0.2 Copyright (c) 2000-2026 the FFmpeg developers",
+ "items": [
+  {
+   "code": "c01",
+   "variant": "a11_clip",
+   "item_code": "c3cd4d266da1",
+   "images": [
+    {
+     "index": -1,
+     "sha256": "01f930c4e3618206e258bf6765722721adbabc1fd2dffaf444005fa76e2f92d9",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 421241,
+     "source": "dataset/panels/cu-line-3.png"
+    },
+    {
+     "index": 0,
+     "sha256": "3059f4d8b4895183fc4ab3502783812656571e064ba8b859c185e6d42fe7f559",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 364903,
+     "source": "runs/h3-fal/cu-line-3_campush_h3.mp4"
+    },
+    {
+     "index": 8,
+     "sha256": "9a12435dd3c3e6577f5844177af3fa75e983919eb25b7c04b35889a64349f7f9",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 418621,
+     "source": "runs/h3-fal/cu-line-3_campush_h3.mp4"
+    },
+    {
+     "index": 16,
+     "sha256": "e44943fab0bf8f8a2a139f8b33a0f95b403379917f4649393eeb100a6eaafde3",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 431877,
+     "source": "runs/h3-fal/cu-line-3_campush_h3.mp4"
+    },
+    {
+     "index": 25,
+     "sha256": "614773f8e6c0f071ce7adea6c36d00a249a047777601059dae50f57ae90dd3c8",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 457505,
+     "source": "runs/h3-fal/cu-line-3_campush_h3.mp4"
+    },
+    {
+     "index": 33,
+     "sha256": "067dced9df3a56d3e2286c403f01c09f9996eb1b8a766bdbd5fdc8a115dcd44f",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 487590,
+     "source": "runs/h3-fal/cu-line-3_campush_h3.mp4"
+    },
+    {
+     "index": 41,
+     "sha256": "7f7c7107eba9c40c303eaaf6e0f4a2e9d735c98b1767cef773fbd2c35a9e8ede",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 505029,
+     "source": "runs/h3-fal/cu-line-3_campush_h3.mp4"
+    },
+    {
+     "index": 49,
+     "sha256": "15d25a979128da9c3d79a6c039eb7e5851bb257becca9069cbf372149693f3fe",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 500756,
+     "source": "runs/h3-fal/cu-line-3_campush_h3.mp4"
+    },
+    {
+     "index": 57,
+     "sha256": "74afa5835834fcebec588f6b70e75f342621a9492f5c8ac69631c119f71908e1",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 513700,
+     "source": "runs/h3-fal/cu-line-3_campush_h3.mp4"
+    },
+    {
+     "index": 66,
+     "sha256": "0d176b4563091fa4f362eb51a7e32afd7d1a10948333cc62f3ba08ed9e20c077",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 519142,
+     "source": "runs/h3-fal/cu-line-3_campush_h3.mp4"
+    },
+    {
+     "index": 74,
+     "sha256": "f96591e0ccdd0213c82bd880049df8f4bb61e907aca4403f37f7974d5791bef6",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 516980,
+     "source": "runs/h3-fal/cu-line-3_campush_h3.mp4"
+    },
+    {
+     "index": 82,
+     "sha256": "a5f0010ff4aaa03bf14a9e58f68717823cb4439ef5bdcd28fdfa3e6d20061865",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 499196,
+     "source": "runs/h3-fal/cu-line-3_campush_h3.mp4"
+    },
+    {
+     "index": 90,
+     "sha256": "07a9d44d7e9bcc7a7bdb53c377ef73170147755c7c55e74f221d4a8308b57c0a",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 471973,
+     "source": "runs/h3-fal/cu-line-3_campush_h3.mp4"
+    },
+    {
+     "index": 98,
+     "sha256": "b38708a6aea2fdcd0b6e19b9eaedc03824c0073cefc618485814ab48249fef74",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 459321,
+     "source": "runs/h3-fal/cu-line-3_campush_h3.mp4"
+    },
+    {
+     "index": 107,
+     "sha256": "8f0fee12002b831bd5387f3ff8d329c3660f34a8e1555bf3d988bced30170d73",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 464322,
+     "source": "runs/h3-fal/cu-line-3_campush_h3.mp4"
+    },
+    {
+     "index": 115,
+     "sha256": "4c513e756ae29ad8617919ef00cacdd2002127b070fd7647d709eddc61fe3772",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 466853,
+     "source": "runs/h3-fal/cu-line-3_campush_h3.mp4"
+    },
+    {
+     "index": 123,
+     "sha256": "4763a83efd25b5474f910e1e67bcae96114cd552fdecec2c73cded58548a2221",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 468982,
+     "source": "runs/h3-fal/cu-line-3_campush_h3.mp4"
+    }
+   ]
+  },
+  {
+   "code": "c02",
+   "variant": "a11_clip",
+   "item_code": "f4a01e31dc15",
+   "images": [
+    {
+     "index": -1,
+     "sha256": "84577bada9f11bc9a5d05ffc9e29474011ada755c5450d27f5a187ad62b3ec0a",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 1002029,
+     "source": "dataset/panels/cu-tone-2.png"
+    },
+    {
+     "index": 0,
+     "sha256": "42d42aa2cdd9089caa64fcc831546c94b4c57801ddd66232db135514bd63aa4c",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 574905,
+     "source": "runs/h3-fal/cu-tone-2_campush_h3.mp4"
+    },
+    {
+     "index": 8,
+     "sha256": "c07cda4e9ffa852551fd28b9dc1afb732833dcb278c9b202e91ce6f6016a024e",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 476899,
+     "source": "runs/h3-fal/cu-tone-2_campush_h3.mp4"
+    },
+    {
+     "index": 16,
+     "sha256": "00288c30096a73a683f81d747837e8e344e2d7fbc2e99119e8a0d699a7bf55b0",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 483407,
+     "source": "runs/h3-fal/cu-tone-2_campush_h3.mp4"
+    },
+    {
+     "index": 25,
+     "sha256": "ee77e0ce173edca50fe28bf23788da2c022bd015121c5d62d0cbe056424ba41b",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 479902,
+     "source": "runs/h3-fal/cu-tone-2_campush_h3.mp4"
+    },
+    {
+     "index": 33,
+     "sha256": "2730467c0880ab42937355ff96f7f2005ebabef3b6635c8476b4cd2c4068079a",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 469137,
+     "source": "runs/h3-fal/cu-tone-2_campush_h3.mp4"
+    },
+    {
+     "index": 41,
+     "sha256": "fb5a20125ed06673ebf0965c76fe0e72485dcbeaca65c93aab6033b2636e7d73",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 442599,
+     "source": "runs/h3-fal/cu-tone-2_campush_h3.mp4"
+    },
+    {
+     "index": 49,
+     "sha256": "2ed604df2fa25081a764fc1956b886c9f3e90442fe29c0597e61781c045583fc",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 434777,
+     "source": "runs/h3-fal/cu-tone-2_campush_h3.mp4"
+    },
+    {
+     "index": 57,
+     "sha256": "7ca1ff943b2a1e95c67443c549565565ca9305ac76a52712de745c91c7f4d16f",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 431516,
+     "source": "runs/h3-fal/cu-tone-2_campush_h3.mp4"
+    },
+    {
+     "index": 66,
+     "sha256": "06e65b1ee6916e19cd66aefbb5a45634ff271c3d3f1a6eabeb7fb0c0ecd27490",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 430908,
+     "source": "runs/h3-fal/cu-tone-2_campush_h3.mp4"
+    },
+    {
+     "index": 74,
+     "sha256": "835544a3d6df548b1555766f11f3a1e1f4a506ab1acb90242a39d8d9a9ebf9ba",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 446145,
+     "source": "runs/h3-fal/cu-tone-2_campush_h3.mp4"
+    },
+    {
+     "index": 82,
+     "sha256": "33cf489acb3b1734ae98c067eda03dc10245e690f21ebf7777be2b0b07717d51",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 461241,
+     "source": "runs/h3-fal/cu-tone-2_campush_h3.mp4"
+    },
+    {
+     "index": 90,
+     "sha256": "896552a2653a9022fcf850c79ba240372f3f1ae93abf8db6d76058fa6ea63170",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 450779,
+     "source": "runs/h3-fal/cu-tone-2_campush_h3.mp4"
+    },
+    {
+     "index": 98,
+     "sha256": "fa04868f4408459de36586c665e985853af685b715adb97c4903f557efaa4f52",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 475593,
+     "source": "runs/h3-fal/cu-tone-2_campush_h3.mp4"
+    },
+    {
+     "index": 107,
+     "sha256": "e94a92a3799bc4ae43b6be5872b3eac3f8a7cceff185847a1d59bbb7d81ca787",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 503550,
+     "source": "runs/h3-fal/cu-tone-2_campush_h3.mp4"
+    },
+    {
+     "index": 115,
+     "sha256": "2435e5ac775e866ffa7fa6dc3d04052cce3a6ed6fa812f50d3ca997129b01144",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 523733,
+     "source": "runs/h3-fal/cu-tone-2_campush_h3.mp4"
+    },
+    {
+     "index": 123,
+     "sha256": "d2ed5a69445265f94e57e1eeb07f6bcbc8f4aa3ba8cd034ad9576715d885e7b7",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 531680,
+     "source": "runs/h3-fal/cu-tone-2_campush_h3.mp4"
+    }
+   ]
+  },
+  {
+   "code": "c03",
+   "variant": "a11_clip",
+   "item_code": "e98002a12581",
+   "images": [
+    {
+     "index": -1,
+     "sha256": "b8cec672b224d1fbfb81e240798dd10eee7826105d691cb395dcd9231a0c8526",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 439123,
+     "source": "dataset/panels/act-line-2.png"
+    },
+    {
+     "index": 0,
+     "sha256": "635d0ecc5877d0083e650f3f96d4d40aedf4a7b4f1f7bb119201a72bbc5befaa",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 303645,
+     "source": "runs/ltx23/act-line-2_burst_ltx23.mp4"
+    },
+    {
+     "index": 8,
+     "sha256": "0233bbb11455ce1f1c2cc2030241d41fa3a0c1fa7f10be50d89c5dfc010ab5cd",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 391817,
+     "source": "runs/ltx23/act-line-2_burst_ltx23.mp4"
+    },
+    {
+     "index": 16,
+     "sha256": "00a387d3e4bdec3c095e0f5e56f4ba3e274b17de9fc50e8914269c9f9374557f",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 401083,
+     "source": "runs/ltx23/act-line-2_burst_ltx23.mp4"
+    },
+    {
+     "index": 24,
+     "sha256": "e5693c7aeb56daa6f00726c29ffcf22d14330782e2b4cc67ae15ef625d54f48b",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 399513,
+     "source": "runs/ltx23/act-line-2_burst_ltx23.mp4"
+    },
+    {
+     "index": 32,
+     "sha256": "c0a46bc9197f7c0c71511319adc2e39128ee6fb821cc8932381f7ef7d576d029",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 414098,
+     "source": "runs/ltx23/act-line-2_burst_ltx23.mp4"
+    },
+    {
+     "index": 40,
+     "sha256": "dff0c52cfdd9447da35113f9de549ec1d41a1eb38e70be9e0455408c690a90bf",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 398848,
+     "source": "runs/ltx23/act-line-2_burst_ltx23.mp4"
+    },
+    {
+     "index": 48,
+     "sha256": "a379523c5537a3f999c711177418e53084f043b3eeaad1772c77a62420efeba0",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 373966,
+     "source": "runs/ltx23/act-line-2_burst_ltx23.mp4"
+    },
+    {
+     "index": 56,
+     "sha256": "c4266ed5ee0d61592d27f4df3fe28081fc2162554f835d471c09e056a1b5dad3",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 382644,
+     "source": "runs/ltx23/act-line-2_burst_ltx23.mp4"
+    },
+    {
+     "index": 64,
+     "sha256": "6287452f60b07bfa8ef5feaa5f94aa11204db96790a20d913bc2aef35398e7c5",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 393714,
+     "source": "runs/ltx23/act-line-2_burst_ltx23.mp4"
+    },
+    {
+     "index": 72,
+     "sha256": "9afcc084068805cbcb2dc0786b210d15a1d91a6d4dddd93939af2fc182a00688",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 399989,
+     "source": "runs/ltx23/act-line-2_burst_ltx23.mp4"
+    },
+    {
+     "index": 80,
+     "sha256": "c88c77e16021ba8a757fd8a258cf09f080b7dfb9be83761927a6748a54526855",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 412218,
+     "source": "runs/ltx23/act-line-2_burst_ltx23.mp4"
+    },
+    {
+     "index": 88,
+     "sha256": "483606a2a685c6fc72fb42725955dc27a6775a01b420d9a7bf387611cecbc210",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 428212,
+     "source": "runs/ltx23/act-line-2_burst_ltx23.mp4"
+    },
+    {
+     "index": 96,
+     "sha256": "af2bce33e41ce352a0f473d89de96cf77575b02cb536233d00de87d7f947a236",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 433546,
+     "source": "runs/ltx23/act-line-2_burst_ltx23.mp4"
+    },
+    {
+     "index": 104,
+     "sha256": "272a31941f18b7626458757005832bde1af89252839b042b94a091e4485c0777",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 436764,
+     "source": "runs/ltx23/act-line-2_burst_ltx23.mp4"
+    },
+    {
+     "index": 112,
+     "sha256": "5a214981ad0d7cab6f97731cd9ef6ee433f4f1df7fb3814137a0c101dc8ee0e3",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 437926,
+     "source": "runs/ltx23/act-line-2_burst_ltx23.mp4"
+    },
+    {
+     "index": 120,
+     "sha256": "e6d5c726d5220576321f38073c74c70b09378187f845538a7d4f4ab1621816d1",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 440232,
+     "source": "runs/ltx23/act-line-2_burst_ltx23.mp4"
+    }
+   ]
+  },
+  {
+   "code": "c04",
+   "variant": "a11_clip",
+   "item_code": "9dac23b7e32c",
+   "images": [
+    {
+     "index": -1,
+     "sha256": "a6c0aaa7afd2a1624577490b5e3d2792f112e33979aead897490994abbed62a1",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 158327,
+     "source": "dataset/panels/act-black-1.png"
+    },
+    {
+     "index": 0,
+     "sha256": "93f0f67a053b36bc72fa4036f3307aadd11ca9b435a75abf35481796ee734335",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 87767,
+     "source": "runs/gen4.5/act-black-1_campush_gen45.mp4"
+    },
+    {
+     "index": 8,
+     "sha256": "bcc16dcc912e7e7bf91d5d70962137cc9b1721b9694897a634dda263ae9f33cd",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 164965,
+     "source": "runs/gen4.5/act-black-1_campush_gen45.mp4"
+    },
+    {
+     "index": 16,
+     "sha256": "10099f463e921edaf89d0881b657a27e3438495d42d172dc8a8d1424c05349d0",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 190864,
+     "source": "runs/gen4.5/act-black-1_campush_gen45.mp4"
+    },
+    {
+     "index": 24,
+     "sha256": "e28242aa3ef98e456ae6c3bed18e1a5bf1c17fccc8d0301d179911a92dacd2f9",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 282898,
+     "source": "runs/gen4.5/act-black-1_campush_gen45.mp4"
+    },
+    {
+     "index": 32,
+     "sha256": "6843d5c9e02d6a4aac3b3f882b231c4cded80f53637f1a4133bf254e09438c86",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 269865,
+     "source": "runs/gen4.5/act-black-1_campush_gen45.mp4"
+    },
+    {
+     "index": 40,
+     "sha256": "152471969d21d9802161efc62dcb48dfe75228554a5c9bc7c13f83cfb4e16ae7",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 267185,
+     "source": "runs/gen4.5/act-black-1_campush_gen45.mp4"
+    },
+    {
+     "index": 48,
+     "sha256": "dacf5d01f252654a1c48b54e42214468edd5f8fe7a71fe8e60836339443f8991",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 380570,
+     "source": "runs/gen4.5/act-black-1_campush_gen45.mp4"
+    },
+    {
+     "index": 56,
+     "sha256": "032bb281793eaace5ce6dcc31e92cf66ff553255ea5c53914986be6839b060ce",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 393347,
+     "source": "runs/gen4.5/act-black-1_campush_gen45.mp4"
+    },
+    {
+     "index": 64,
+     "sha256": "b8b54beffffb7994f6d18bf356ca2f5268cfc8043aa42a92440a07df2bd66fa1",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 394122,
+     "source": "runs/gen4.5/act-black-1_campush_gen45.mp4"
+    },
+    {
+     "index": 72,
+     "sha256": "da513be9530b87a4e64792a8d2308b672c04dde149c549f323bd8535cb8767ba",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 393419,
+     "source": "runs/gen4.5/act-black-1_campush_gen45.mp4"
+    },
+    {
+     "index": 80,
+     "sha256": "2bcc0e6928a06ca6fcc2aa3e8f82e3bd4d55a11f37e73a14525f7c4509e26217",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 391089,
+     "source": "runs/gen4.5/act-black-1_campush_gen45.mp4"
+    },
+    {
+     "index": 88,
+     "sha256": "e4a2748cc116737dd3afdff6d0f9add39febc0a8956049890e2947f1d899d920",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 387965,
+     "source": "runs/gen4.5/act-black-1_campush_gen45.mp4"
+    },
+    {
+     "index": 96,
+     "sha256": "8c8a0d019c638637fd904950c47134cf16af629d62f3f74f18f5137118343eac",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 383690,
+     "source": "runs/gen4.5/act-black-1_campush_gen45.mp4"
+    },
+    {
+     "index": 104,
+     "sha256": "bcea8dce70c209b15caac13ce9d56cebae5c7cc8ca81fe1f522b92c7e4b208e0",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 379829,
+     "source": "runs/gen4.5/act-black-1_campush_gen45.mp4"
+    },
+    {
+     "index": 112,
+     "sha256": "d6e9c051c63a2fe9c4d0d3cdc9b57571b8568f3dec2464be45c4bfe34a6d069d",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 378090,
+     "source": "runs/gen4.5/act-black-1_campush_gen45.mp4"
+    },
+    {
+     "index": 120,
+     "sha256": "e20be2c182276a20ea75e65f5b85d6a960af8e787556d5c3f3c1927cf94de926",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 370097,
+     "source": "runs/gen4.5/act-black-1_campush_gen45.mp4"
+    }
+   ]
+  },
+  {
+   "code": "c05",
+   "variant": "a11_clip",
+   "item_code": "279708df435d",
+   "images": [
+    {
+     "index": -1,
+     "sha256": "513a2619be7baad05d3ba8844fb43dd6488444db2f4aa03476ae1d940ce65db8",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 488685,
+     "source": "dataset/panels/chain-est-cosmic-1.png"
+    },
+    {
+     "index": 0,
+     "sha256": "e35a04071e17e0c0900faf86b4c6b509557ab87107d37e60de2c4ff17054a61b",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 404952,
+     "source": "runs/gen4.5/chain-est-cosmic-1_idle_gen45.mp4"
+    },
+    {
+     "index": 8,
+     "sha256": "a794c3bb0a07c3ffff3be7e00f64da325f9fe9cbbd0798533ca4320ebabd7212",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 457361,
+     "source": "runs/gen4.5/chain-est-cosmic-1_idle_gen45.mp4"
+    },
+    {
+     "index": 16,
+     "sha256": "95fe8488ffcbc0ac668533ebbe3ae0f18f298a11f05a6b9da07f03c3292b93da",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 465427,
+     "source": "runs/gen4.5/chain-est-cosmic-1_idle_gen45.mp4"
+    },
+    {
+     "index": 24,
+     "sha256": "411fa0fa82501283dcc42b626e2270f990272d44062ee93a91786b7f4d0fca3f",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 468346,
+     "source": "runs/gen4.5/chain-est-cosmic-1_idle_gen45.mp4"
+    },
+    {
+     "index": 32,
+     "sha256": "dfa93b18ceef1eeb14ba16b4cefab0a42687805ad2a4cfb57f37f85f48a3c7ad",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 470063,
+     "source": "runs/gen4.5/chain-est-cosmic-1_idle_gen45.mp4"
+    },
+    {
+     "index": 40,
+     "sha256": "9163f8435da04439b4eaec0b781b429b8a1e4430486255935144612c5e57b2c3",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 471329,
+     "source": "runs/gen4.5/chain-est-cosmic-1_idle_gen45.mp4"
+    },
+    {
+     "index": 48,
+     "sha256": "eae417cc4b477c2297b4655b3f571160d94078a3ff65f9bb089ad3c7e86c4396",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 473696,
+     "source": "runs/gen4.5/chain-est-cosmic-1_idle_gen45.mp4"
+    },
+    {
+     "index": 56,
+     "sha256": "263c9cfdcd24ea97cdb9b02087eefd5b2b27561b0699a8caffacc3900c4bbcdc",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 473706,
+     "source": "runs/gen4.5/chain-est-cosmic-1_idle_gen45.mp4"
+    },
+    {
+     "index": 64,
+     "sha256": "9c2d4de9a310f28a3f0aec41cc0a26ee1a89c8982bf0e5f4641efa79db3d959a",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 471489,
+     "source": "runs/gen4.5/chain-est-cosmic-1_idle_gen45.mp4"
+    },
+    {
+     "index": 72,
+     "sha256": "d25964903c0c0103c50bf3990ffbfb64a88f709ca9073d45d8010f5259893a13",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 470445,
+     "source": "runs/gen4.5/chain-est-cosmic-1_idle_gen45.mp4"
+    },
+    {
+     "index": 80,
+     "sha256": "ac38d68af354eb6a3cdb7e87928f2b687c5fa7afd4a993c42ec07601de296a87",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 470915,
+     "source": "runs/gen4.5/chain-est-cosmic-1_idle_gen45.mp4"
+    },
+    {
+     "index": 88,
+     "sha256": "517fde7b228692097abb74b97a8cc6e6fb7ff2cb529a5cb4340b1c5270317b86",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 470415,
+     "source": "runs/gen4.5/chain-est-cosmic-1_idle_gen45.mp4"
+    },
+    {
+     "index": 96,
+     "sha256": "437665984979d1714affd7407ba0ef5b75d3de2aaf1f7885bd8d7bd08aa01bf6",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 468028,
+     "source": "runs/gen4.5/chain-est-cosmic-1_idle_gen45.mp4"
+    },
+    {
+     "index": 104,
+     "sha256": "4ebc52ff25dc7f1031b09c7d8a116e7e71a6fbdd2f7314dddc18584f8e507002",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 466732,
+     "source": "runs/gen4.5/chain-est-cosmic-1_idle_gen45.mp4"
+    },
+    {
+     "index": 112,
+     "sha256": "7a281c1f4234abbf9c85258e99638847576b9a69af7a712bfbeacdffb1ee0a44",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 464551,
+     "source": "runs/gen4.5/chain-est-cosmic-1_idle_gen45.mp4"
+    },
+    {
+     "index": 120,
+     "sha256": "367976cb6bf49e3968b0779e4d4083d66821f849b2cb10bfb489b803bd51b9d2",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 463849,
+     "source": "runs/gen4.5/chain-est-cosmic-1_idle_gen45.mp4"
+    }
+   ]
+  },
+  {
+   "code": "c06",
+   "variant": "a11_clip",
+   "item_code": "e896b11a9e13",
+   "images": [
+    {
+     "index": -1,
+     "sha256": "01f930c4e3618206e258bf6765722721adbabc1fd2dffaf444005fa76e2f92d9",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 421241,
+     "source": "dataset/panels/cu-line-3.png"
+    },
+    {
+     "index": 0,
+     "sha256": "accd317c246f644e8467caa477033e0c5c6db95e41f425faaf1e12ef654f7b32",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 395372,
+     "source": "runs/gen4_turbo/cu-line-3_campush_gen4t.mp4"
+    },
+    {
+     "index": 8,
+     "sha256": "decc5bd12a5265414b8525c67e967c3776c791aab6ddd72c8f3d0cf9dc755d69",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 409673,
+     "source": "runs/gen4_turbo/cu-line-3_campush_gen4t.mp4"
+    },
+    {
+     "index": 16,
+     "sha256": "686494a0479eaf5a80685653c8df3d3cf3d1ecae75414d333261ad556ae31f81",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 418131,
+     "source": "runs/gen4_turbo/cu-line-3_campush_gen4t.mp4"
+    },
+    {
+     "index": 24,
+     "sha256": "720385dcd5d277081c687fedee879f98b4ec0263bdf5bc44116ea7e0d01dc085",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 420297,
+     "source": "runs/gen4_turbo/cu-line-3_campush_gen4t.mp4"
+    },
+    {
+     "index": 32,
+     "sha256": "6b71c75c85df1dfaa3af047059171e08393f11b3ad83de15852bb62f946d5d38",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 424208,
+     "source": "runs/gen4_turbo/cu-line-3_campush_gen4t.mp4"
+    },
+    {
+     "index": 40,
+     "sha256": "cd63e90490b9f14b3f3de622998c622eccb4a5ef1e0dd17bc5b595f44113c02e",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 426559,
+     "source": "runs/gen4_turbo/cu-line-3_campush_gen4t.mp4"
+    },
+    {
+     "index": 48,
+     "sha256": "c808a76d2168b01ef3cc267811c429b108712b4f4a3a80bf67f2569d7328da10",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 430837,
+     "source": "runs/gen4_turbo/cu-line-3_campush_gen4t.mp4"
+    },
+    {
+     "index": 56,
+     "sha256": "419e11d1c6759c9d15f0f005de522b7aaf2e62d5c5c7603885c96aaeeb5fd2ad",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 434715,
+     "source": "runs/gen4_turbo/cu-line-3_campush_gen4t.mp4"
+    },
+    {
+     "index": 64,
+     "sha256": "0c3afd10c0a579e9d582330b69692660ddca8c3316707d0d0b40a99db3a097b0",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 436823,
+     "source": "runs/gen4_turbo/cu-line-3_campush_gen4t.mp4"
+    },
+    {
+     "index": 72,
+     "sha256": "1505af8cc4e69b4bc926a64c150116937a0244f6d4e25c7c5b37444371e3408e",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 439240,
+     "source": "runs/gen4_turbo/cu-line-3_campush_gen4t.mp4"
+    },
+    {
+     "index": 80,
+     "sha256": "be0494e4b3ea468ef6f40e3e17794d8c0490101ae75cd5c2b9a5c4b56b5b927c",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 438346,
+     "source": "runs/gen4_turbo/cu-line-3_campush_gen4t.mp4"
+    },
+    {
+     "index": 88,
+     "sha256": "fb39aa19db128af8e9983d45f3529849c84ad0928dc0218659926f25e263c65c",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 437999,
+     "source": "runs/gen4_turbo/cu-line-3_campush_gen4t.mp4"
+    },
+    {
+     "index": 96,
+     "sha256": "ff29d59e9dec974c015be8c9681a6d43ea815ea3865e7208d93f9e562d3cbb5c",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 435290,
+     "source": "runs/gen4_turbo/cu-line-3_campush_gen4t.mp4"
+    },
+    {
+     "index": 104,
+     "sha256": "b4203f88850da1cb120e024e50ef7963b86fe8e498144337f2e14386c3a49351",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 430390,
+     "source": "runs/gen4_turbo/cu-line-3_campush_gen4t.mp4"
+    },
+    {
+     "index": 112,
+     "sha256": "dd00a3ab78b4df078f8be96b0c6c2cd5c30ac42de2f5ab62ab6f5b07107db566",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 424022,
+     "source": "runs/gen4_turbo/cu-line-3_campush_gen4t.mp4"
+    },
+    {
+     "index": 120,
+     "sha256": "06c9530c8ca1f9745c767cade22fe9d1710f3cc067c000dab95b096cd5b5dfd4",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 415647,
+     "source": "runs/gen4_turbo/cu-line-3_campush_gen4t.mp4"
+    }
+   ]
+  },
+  {
+   "code": "c07",
+   "variant": "a11_clip",
+   "item_code": "1c25fb24cd35",
+   "images": [
+    {
+     "index": -1,
+     "sha256": "3803e24584a1b9ce834d5a71c1281459665f4dd94398f61cafb05b065fd7a64f",
+     "size": [
+      439,
+      768
+     ],
+     "bytes": 546218,
+     "source": "dataset/panels/cip-act-tank-1.png"
+    },
+    {
+     "index": 0,
+     "sha256": "04e4c76d954b6318c968a33d59f153b70e5161bc109437ce2cf0ecec1089080f",
+     "size": [
+      500,
+      909
+     ],
+     "bytes": 577664,
+     "source": "runs/ltx23/cip-act-tank-1_idle_ltx23.mp4"
+    },
+    {
+     "index": 8,
+     "sha256": "4823e445fd6aa8700b23de13af390de0695b0ae6a35110a461b0525edfbcd9cb",
+     "size": [
+      500,
+      909
+     ],
+     "bytes": 605604,
+     "source": "runs/ltx23/cip-act-tank-1_idle_ltx23.mp4"
+    },
+    {
+     "index": 16,
+     "sha256": "c9fbdba8062bb52c9a1faafd3c085df44d50b742c5d334655275bead2584954e",
+     "size": [
+      500,
+      909
+     ],
+     "bytes": 614413,
+     "source": "runs/ltx23/cip-act-tank-1_idle_ltx23.mp4"
+    },
+    {
+     "index": 24,
+     "sha256": "f7322f8c8c985312c76d794a37493d8cf7546f504db4be48b121d3db85b5d050",
+     "size": [
+      500,
+      909
+     ],
+     "bytes": 618608,
+     "source": "runs/ltx23/cip-act-tank-1_idle_ltx23.mp4"
+    },
+    {
+     "index": 32,
+     "sha256": "09bf4eefd62ba9b9fbba07c96f9413dc672563f7b99332ededa1015b17b50dc6",
+     "size": [
+      500,
+      909
+     ],
+     "bytes": 622601,
+     "source": "runs/ltx23/cip-act-tank-1_idle_ltx23.mp4"
+    },
+    {
+     "index": 40,
+     "sha256": "5e3d72d33bb44bc41ffbdf0cc6894e7142927766042b12cb2837daf06c98995f",
+     "size": [
+      500,
+      909
+     ],
+     "bytes": 624446,
+     "source": "runs/ltx23/cip-act-tank-1_idle_ltx23.mp4"
+    },
+    {
+     "index": 48,
+     "sha256": "d20a71c83c1e434898cece62d66a56bb724946296d3c8602f0230a87731fe437",
+     "size": [
+      500,
+      909
+     ],
+     "bytes": 627229,
+     "source": "runs/ltx23/cip-act-tank-1_idle_ltx23.mp4"
+    },
+    {
+     "index": 56,
+     "sha256": "6d080d4194abf93c08c9a759d1605e42df8f7223ac0b0ae718a16227e2e308c7",
+     "size": [
+      500,
+      909
+     ],
+     "bytes": 626437,
+     "source": "runs/ltx23/cip-act-tank-1_idle_ltx23.mp4"
+    },
+    {
+     "index": 64,
+     "sha256": "3a19dc2720255a6c35967bca4f0a0a9e612accdd1658133f298640ea7ae7b5cf",
+     "size": [
+      500,
+      909
+     ],
+     "bytes": 628253,
+     "source": "runs/ltx23/cip-act-tank-1_idle_ltx23.mp4"
+    },
+    {
+     "index": 72,
+     "sha256": "ec1d3bc78f92fc8aaf8d56451ed5edddcf8058b6c91adaf609d3c3a66fd5fc7f",
+     "size": [
+      500,
+      909
+     ],
+     "bytes": 629292,
+     "source": "runs/ltx23/cip-act-tank-1_idle_ltx23.mp4"
+    },
+    {
+     "index": 80,
+     "sha256": "eeacd149daec3c72b0510e6cfdbe89fcec2661e2e1cbc46a3d52db7aa6658d85",
+     "size": [
+      500,
+      909
+     ],
+     "bytes": 630188,
+     "source": "runs/ltx23/cip-act-tank-1_idle_ltx23.mp4"
+    },
+    {
+     "index": 88,
+     "sha256": "3a68290531cb47b17109525c387e5c6bb9c27687e7eafaf2013a85217d45aee4",
+     "size": [
+      500,
+      909
+     ],
+     "bytes": 631045,
+     "source": "runs/ltx23/cip-act-tank-1_idle_ltx23.mp4"
+    },
+    {
+     "index": 96,
+     "sha256": "251e497fe843f8b8a3f9c651d03423ca43f7cda89afa987146566009c50143e9",
+     "size": [
+      500,
+      909
+     ],
+     "bytes": 631449,
+     "source": "runs/ltx23/cip-act-tank-1_idle_ltx23.mp4"
+    },
+    {
+     "index": 104,
+     "sha256": "71c257421fb8fc7b7863fb90586c565cb5a1d7557b6ee1ef3ba9f73410757b5c",
+     "size": [
+      500,
+      909
+     ],
+     "bytes": 630448,
+     "source": "runs/ltx23/cip-act-tank-1_idle_ltx23.mp4"
+    },
+    {
+     "index": 112,
+     "sha256": "ec8f4d027861718cda0bab8dcca594c3c2a58936403e4e963df38968009fe65a",
+     "size": [
+      500,
+      909
+     ],
+     "bytes": 630238,
+     "source": "runs/ltx23/cip-act-tank-1_idle_ltx23.mp4"
+    },
+    {
+     "index": 120,
+     "sha256": "2477adba627a1aca7066913cce00d5d208d39c5ff98e4945e2d6296294dcdb32",
+     "size": [
+      500,
+      909
+     ],
+     "bytes": 630575,
+     "source": "runs/ltx23/cip-act-tank-1_idle_ltx23.mp4"
+    }
+   ]
+  },
+  {
+   "code": "c08",
+   "variant": "a11_clip",
+   "item_code": "24dcf661e20c",
+   "images": [
+    {
+     "index": -1,
+     "sha256": "263baf1c42cbaf34aca8420bf06c19035769e889d78a00d11e83e6ae94aaf5a9",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 418324,
+     "source": "dataset/panels/est-line-1.png"
+    },
+    {
+     "index": 0,
+     "sha256": "a7c3255d14e4066800d330995fe0b3521e00738dcc677328bb742120e71d5866",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 336470,
+     "source": "runs/gen4_turbo/est-line-1_idle_gen4t.mp4"
+    },
+    {
+     "index": 8,
+     "sha256": "852d7a3e73b15b2248bb2c0e3bb325e5a09bc05b91b04456900447b035c33d65",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 373299,
+     "source": "runs/gen4_turbo/est-line-1_idle_gen4t.mp4"
+    },
+    {
+     "index": 16,
+     "sha256": "3ba33e9dfbcb0aaada40d180c2ef2334a7876942d53082620ee9aba102418b31",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 372709,
+     "source": "runs/gen4_turbo/est-line-1_idle_gen4t.mp4"
+    },
+    {
+     "index": 24,
+     "sha256": "63832d6d15bb489864b7642cc05b74bf06091918ffbfa7d1efeff5e43e0d76e0",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 379620,
+     "source": "runs/gen4_turbo/est-line-1_idle_gen4t.mp4"
+    },
+    {
+     "index": 32,
+     "sha256": "25a579fd3e1da6b06ae78fa4a2a8db84d4d247a43a27c2c6c357c8132acc16f0",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 382199,
+     "source": "runs/gen4_turbo/est-line-1_idle_gen4t.mp4"
+    },
+    {
+     "index": 40,
+     "sha256": "bb27e90a629c2b56f2dfb7345bd9884c116d71e6d8fa205152c42a3126e14978",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 384435,
+     "source": "runs/gen4_turbo/est-line-1_idle_gen4t.mp4"
+    },
+    {
+     "index": 48,
+     "sha256": "5e06d4f35c0378a1bc198e8c29e5d2f68517e5a5f323dea23c001678a690ff17",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 387001,
+     "source": "runs/gen4_turbo/est-line-1_idle_gen4t.mp4"
+    },
+    {
+     "index": 56,
+     "sha256": "7f4fddeaf14136b0555c1ae9f27c4a801139856506dd87cefef57a5c0ff23b57",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 387581,
+     "source": "runs/gen4_turbo/est-line-1_idle_gen4t.mp4"
+    },
+    {
+     "index": 64,
+     "sha256": "6f6da2a442a97f2ef4cf55183a9a543e809d8451ee97a60821569591f50b5ba1",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 389499,
+     "source": "runs/gen4_turbo/est-line-1_idle_gen4t.mp4"
+    },
+    {
+     "index": 72,
+     "sha256": "f0c5e2870067e1461b8acaea74217bfc2c818b2d4b406c4cdbc85f75eaf5a8a8",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 390789,
+     "source": "runs/gen4_turbo/est-line-1_idle_gen4t.mp4"
+    },
+    {
+     "index": 80,
+     "sha256": "7cd248e1711732bdbd56d45014a772b2eef90a9aa8a834970c49bb8fe289c21e",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 391673,
+     "source": "runs/gen4_turbo/est-line-1_idle_gen4t.mp4"
+    },
+    {
+     "index": 88,
+     "sha256": "61aba21e0d59a3f96e3b448e47caf8106894177d5e5b8d0ef1a0e66946d737c7",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 393836,
+     "source": "runs/gen4_turbo/est-line-1_idle_gen4t.mp4"
+    },
+    {
+     "index": 96,
+     "sha256": "64e4a4f644e99aee7689a39de636da8ddc84494dae98a856a15ae38d0f3d5c85",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 393419,
+     "source": "runs/gen4_turbo/est-line-1_idle_gen4t.mp4"
+    },
+    {
+     "index": 104,
+     "sha256": "07e1ff461127e082dca895fae1776237a8c2a699c2e174a259f8f7368006f71c",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 395057,
+     "source": "runs/gen4_turbo/est-line-1_idle_gen4t.mp4"
+    },
+    {
+     "index": 112,
+     "sha256": "e9f158736b044dca930636d4b8ccbcf3ba8c46e394f64ff514f6b97a3d82d91e",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 393966,
+     "source": "runs/gen4_turbo/est-line-1_idle_gen4t.mp4"
+    },
+    {
+     "index": 120,
+     "sha256": "a6082519f409dc94be204e45d107b1d8aee623d774046ba931f6aec532aa549f",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 395277,
+     "source": "runs/gen4_turbo/est-line-1_idle_gen4t.mp4"
+    }
+   ]
+  },
+  {
+   "code": "c09",
+   "variant": "a11_clip",
+   "item_code": "3c3cbca58159",
+   "images": [
+    {
+     "index": -1,
+     "sha256": "3803e24584a1b9ce834d5a71c1281459665f4dd94398f61cafb05b065fd7a64f",
+     "size": [
+      439,
+      768
+     ],
+     "bytes": 546218,
+     "source": "dataset/panels/cip-act-tank-1.png"
+    },
+    {
+     "index": 0,
+     "sha256": "d5e9cfb059f38b26514c3fa1fc8ffa800cba889393be79867febcfb4f669a27f",
+     "size": [
+      500,
+      889
+     ],
+     "bytes": 554772,
+     "source": "runs/gen4.5/cip-act-tank-1_burst_gen45.mp4"
+    },
+    {
+     "index": 8,
+     "sha256": "d1b2f027a35becbb171f1a47b28311b8feb504279849f3cf3ea8ca1235367ca4",
+     "size": [
+      500,
+      889
+     ],
+     "bytes": 660360,
+     "source": "runs/gen4.5/cip-act-tank-1_burst_gen45.mp4"
+    },
+    {
+     "index": 16,
+     "sha256": "6e91566203ec44814a351399e172178997bd22c74d9af6ea4d9c15c6bf38ec73",
+     "size": [
+      500,
+      889
+     ],
+     "bytes": 659344,
+     "source": "runs/gen4.5/cip-act-tank-1_burst_gen45.mp4"
+    },
+    {
+     "index": 24,
+     "sha256": "e2fc68e6c073fb50f2eb141e8a3355f9fb69543af4e01a34d15bc50537d46104",
+     "size": [
+      500,
+      889
+     ],
+     "bytes": 638311,
+     "source": "runs/gen4.5/cip-act-tank-1_burst_gen45.mp4"
+    },
+    {
+     "index": 32,
+     "sha256": "a65ba99104e42b3415f3233b8903ea942ecc0dce3c83fd771c28bf4bc3695bea",
+     "size": [
+      500,
+      889
+     ],
+     "bytes": 625073,
+     "source": "runs/gen4.5/cip-act-tank-1_burst_gen45.mp4"
+    },
+    {
+     "index": 40,
+     "sha256": "13642746ceb3bcfc85a0635cfc831c610bedfd80fdd2f7c424385ea2c8efb353",
+     "size": [
+      500,
+      889
+     ],
+     "bytes": 626063,
+     "source": "runs/gen4.5/cip-act-tank-1_burst_gen45.mp4"
+    },
+    {
+     "index": 48,
+     "sha256": "b5e285b4d09abeba5d324c58af28b7eaf8190f6acc14e4bfb6c00ba21ce8e939",
+     "size": [
+      500,
+      889
+     ],
+     "bytes": 637347,
+     "source": "runs/gen4.5/cip-act-tank-1_burst_gen45.mp4"
+    },
+    {
+     "index": 56,
+     "sha256": "f74633caa43b5b64918024577c26a206e774e7018637e99cbf6f2308aa320fc9",
+     "size": [
+      500,
+      889
+     ],
+     "bytes": 627041,
+     "source": "runs/gen4.5/cip-act-tank-1_burst_gen45.mp4"
+    },
+    {
+     "index": 64,
+     "sha256": "bc930451c34ebd94541f1853423615eff0221d54674b19287a775b4717282440",
+     "size": [
+      500,
+      889
+     ],
+     "bytes": 604401,
+     "source": "runs/gen4.5/cip-act-tank-1_burst_gen45.mp4"
+    },
+    {
+     "index": 72,
+     "sha256": "0033ce45b64ed2984fb9801f2e84af2eca0af10ff9b2f64d1acc2526a5a9f46f",
+     "size": [
+      500,
+      889
+     ],
+     "bytes": 610255,
+     "source": "runs/gen4.5/cip-act-tank-1_burst_gen45.mp4"
+    },
+    {
+     "index": 80,
+     "sha256": "db1522dea15719ce00977b6d99d425b2b4f92dbcec8ba219d459576270d05e2b",
+     "size": [
+      500,
+      889
+     ],
+     "bytes": 598861,
+     "source": "runs/gen4.5/cip-act-tank-1_burst_gen45.mp4"
+    },
+    {
+     "index": 88,
+     "sha256": "a0ce3648d117f2807815963446b654c1944c23624c22c81c0315cd864c2a92fc",
+     "size": [
+      500,
+      889
+     ],
+     "bytes": 598733,
+     "source": "runs/gen4.5/cip-act-tank-1_burst_gen45.mp4"
+    },
+    {
+     "index": 96,
+     "sha256": "b8e7f7471528b91b8287903f001f30657ffcdb60c21a0ecd828265344c1390b1",
+     "size": [
+      500,
+      889
+     ],
+     "bytes": 601055,
+     "source": "runs/gen4.5/cip-act-tank-1_burst_gen45.mp4"
+    },
+    {
+     "index": 104,
+     "sha256": "a70ce16860b05fee552a593ae6d476d57b3de458b4073b3e63d5b294f0ec0e58",
+     "size": [
+      500,
+      889
+     ],
+     "bytes": 600774,
+     "source": "runs/gen4.5/cip-act-tank-1_burst_gen45.mp4"
+    },
+    {
+     "index": 112,
+     "sha256": "c1d455861b9f8191bfdd728d6f93db0cf1295c35a33b9da0b50cd8a6cb40684d",
+     "size": [
+      500,
+      889
+     ],
+     "bytes": 602504,
+     "source": "runs/gen4.5/cip-act-tank-1_burst_gen45.mp4"
+    },
+    {
+     "index": 120,
+     "sha256": "39a9bccc0f1c1ab6e2315de9a65cb4e71425793d918caea41aa9302749d6dc0c",
+     "size": [
+      500,
+      889
+     ],
+     "bytes": 600776,
+     "source": "runs/gen4.5/cip-act-tank-1_burst_gen45.mp4"
+    }
+   ]
+  },
+  {
+   "code": "c10",
+   "variant": "a11_clip",
+   "item_code": "b0f90f1ee57b",
+   "images": [
+    {
+     "index": -1,
+     "sha256": "513a2619be7baad05d3ba8844fb43dd6488444db2f4aa03476ae1d940ce65db8",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 488685,
+     "source": "dataset/panels/chain-est-cosmic-1.png"
+    },
+    {
+     "index": 0,
+     "sha256": "bfc3a7e1a70091e314fa88f0306faed0949da601b8cde66a7a88456188743d1e",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 365111,
+     "source": "runs/wan22/chain-est-cosmic-1_campush_wan22.mp4"
+    },
+    {
+     "index": 8,
+     "sha256": "ae379a45f24d6ba1b8882876de0c778c6ce8653a2b0af1a8f42441ac0fe0c6f6",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 373005,
+     "source": "runs/wan22/chain-est-cosmic-1_campush_wan22.mp4"
+    },
+    {
+     "index": 16,
+     "sha256": "881947bb42e40e6a47a86553fb1e746a01d00ef1d2c8d53ad562a24cfce6c06f",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 370813,
+     "source": "runs/wan22/chain-est-cosmic-1_campush_wan22.mp4"
+    },
+    {
+     "index": 24,
+     "sha256": "97f71e70716870969897e849e73688623100725bf338a1c2729b33576e1c6011",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 372446,
+     "source": "runs/wan22/chain-est-cosmic-1_campush_wan22.mp4"
+    },
+    {
+     "index": 32,
+     "sha256": "d410b4981077c7a1404ff757bb0b5929e3e0b6fb1a5264c37e273c2364b90a4e",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 382606,
+     "source": "runs/wan22/chain-est-cosmic-1_campush_wan22.mp4"
+    },
+    {
+     "index": 40,
+     "sha256": "5ac0e6e7fe01fbe24bbf5da6d0d95a27a394a97ba18b3daf59ebcfe6474a192f",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 379838,
+     "source": "runs/wan22/chain-est-cosmic-1_campush_wan22.mp4"
+    },
+    {
+     "index": 48,
+     "sha256": "75b989c4d5108d055fff37c6884c48fb36702a851208efd708677b197da2a015",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 380141,
+     "source": "runs/wan22/chain-est-cosmic-1_campush_wan22.mp4"
+    },
+    {
+     "index": 56,
+     "sha256": "4f62fc573f268d8f1ff372b147696480ce476257f54fcdccc82324969b3c0117",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 386866,
+     "source": "runs/wan22/chain-est-cosmic-1_campush_wan22.mp4"
+    },
+    {
+     "index": 64,
+     "sha256": "2bc0250ae9e4604e1b2b334f7822dd544de4c3aa9b5f64e255bc8d191c812ced",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 381996,
+     "source": "runs/wan22/chain-est-cosmic-1_campush_wan22.mp4"
+    },
+    {
+     "index": 72,
+     "sha256": "b398043c093d20a24e18c2655fc07790cfacb71677a0ead1d7b730810d3b963f",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 380501,
+     "source": "runs/wan22/chain-est-cosmic-1_campush_wan22.mp4"
+    },
+    {
+     "index": 80,
+     "sha256": "2dc6526fc4b52e77ca3b551f589259b181bb9af4d17d78b1ea92dbd676f82d8e",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 381217,
+     "source": "runs/wan22/chain-est-cosmic-1_campush_wan22.mp4"
+    },
+    {
+     "index": 88,
+     "sha256": "bf7c18947310382f7661c62f3cf11ce6f1274d8cfac6123af1f26e537532036e",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 383369,
+     "source": "runs/wan22/chain-est-cosmic-1_campush_wan22.mp4"
+    },
+    {
+     "index": 96,
+     "sha256": "4fa3f0bc4aa7d35fae196a98d155bf2f51e04acfd8438b4c19220d36e7a29f32",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 384559,
+     "source": "runs/wan22/chain-est-cosmic-1_campush_wan22.mp4"
+    },
+    {
+     "index": 104,
+     "sha256": "899b477f1005a6942e67e88439af1833aa630ef60831497b52bbd568ca9b3776",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 384701,
+     "source": "runs/wan22/chain-est-cosmic-1_campush_wan22.mp4"
+    },
+    {
+     "index": 112,
+     "sha256": "a97e92be51668a70de4b7c9039dbd24ddb27382e68f26b8cc8c333a27decd6bf",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 385796,
+     "source": "runs/wan22/chain-est-cosmic-1_campush_wan22.mp4"
+    },
+    {
+     "index": 120,
+     "sha256": "84c0ffd1ef5b9bd5db6c6300d3bd9ab09c2884d63ca093c9f961b4a1ce0e1b38",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 386521,
+     "source": "runs/wan22/chain-est-cosmic-1_campush_wan22.mp4"
+    }
+   ]
+  },
+  {
+   "code": "c11",
+   "variant": "a11_clip",
+   "item_code": "ba2afbfb7f11",
+   "images": [
+    {
+     "index": -1,
+     "sha256": "4741a8ee07cff3e851c6555d39e86411d5ecfe2d51429c026588595ec37a46e6",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 233044,
+     "source": "dataset/panels/cu-line-1.png"
+    },
+    {
+     "index": 0,
+     "sha256": "f9a0d4b41319e80f67f3560f1f623143e4b1b01d3a053eb6397e13b8feb2bc17",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 165797,
+     "source": "runs/h3-fal/cu-line-1_idle_h3.mp4"
+    },
+    {
+     "index": 8,
+     "sha256": "4eb3ab151e05cd6d819f23c53d513553e4d9f93acf3bfb9f45981d0533be53a1",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 232255,
+     "source": "runs/h3-fal/cu-line-1_idle_h3.mp4"
+    },
+    {
+     "index": 16,
+     "sha256": "aa859120b206efd9efbc60f3d8d9a8d65763c6d0697d35de2ba9c9915fda03c3",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 233211,
+     "source": "runs/h3-fal/cu-line-1_idle_h3.mp4"
+    },
+    {
+     "index": 25,
+     "sha256": "4faed704b654b23407f028c9a041a3c8bd2367d962b9534600a2278c9837e8ec",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 248441,
+     "source": "runs/h3-fal/cu-line-1_idle_h3.mp4"
+    },
+    {
+     "index": 33,
+     "sha256": "25632b3e9d7e24d75aefa1c63b9b4c96a2c271a678ae91c8b7c1e5db2e15f143",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 264397,
+     "source": "runs/h3-fal/cu-line-1_idle_h3.mp4"
+    },
+    {
+     "index": 41,
+     "sha256": "73da028630e90686a151b226d28063dcb622a82897cd76c08da96dd87c182dec",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 277718,
+     "source": "runs/h3-fal/cu-line-1_idle_h3.mp4"
+    },
+    {
+     "index": 49,
+     "sha256": "d5a58de6348d5c5b351a2b2c20d48b13fc3e812a2c28b617346b5cd72ca0572f",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 273389,
+     "source": "runs/h3-fal/cu-line-1_idle_h3.mp4"
+    },
+    {
+     "index": 57,
+     "sha256": "8832cdfecfceaf74a990d99589e2da8569594bf756b5c06830571a68c94ca2ab",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 277311,
+     "source": "runs/h3-fal/cu-line-1_idle_h3.mp4"
+    },
+    {
+     "index": 66,
+     "sha256": "35245da4ee6ad7af1ed765204accdc9bf7208fab5c1ec92a30d945367b07716c",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 279018,
+     "source": "runs/h3-fal/cu-line-1_idle_h3.mp4"
+    },
+    {
+     "index": 74,
+     "sha256": "465180cc9576fe7451f66d5e6451176454009129a3dff107ccad8387fbb32744",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 283718,
+     "source": "runs/h3-fal/cu-line-1_idle_h3.mp4"
+    },
+    {
+     "index": 82,
+     "sha256": "c1d4e2eef226216f5dd4089b3449f835dfd995a27e14b9eb81714d952cbfa5b5",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 285758,
+     "source": "runs/h3-fal/cu-line-1_idle_h3.mp4"
+    },
+    {
+     "index": 90,
+     "sha256": "022d07e93358a81b305fc629bd728b311cfa94ae8e6e47b3d9626f1c7f5fbece",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 291335,
+     "source": "runs/h3-fal/cu-line-1_idle_h3.mp4"
+    },
+    {
+     "index": 98,
+     "sha256": "1b0edb29a6af749ba97ce9d2e15309ef4a6611bf85cb50e3d7862a068a3de2fa",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 288544,
+     "source": "runs/h3-fal/cu-line-1_idle_h3.mp4"
+    },
+    {
+     "index": 107,
+     "sha256": "6b71f5c5faf2683cf52039e0ab44733c71748bd45345bd18d59b369ca165385f",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 286805,
+     "source": "runs/h3-fal/cu-line-1_idle_h3.mp4"
+    },
+    {
+     "index": 115,
+     "sha256": "7229f1e9ed5996307ff36c2fc0caced1edcd286f9ccf7178fec3cf0a47a5d39f",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 286978,
+     "source": "runs/h3-fal/cu-line-1_idle_h3.mp4"
+    },
+    {
+     "index": 123,
+     "sha256": "198418908e0650e7c5fd0861cad0c57dfdcea67e4d4b50f12d87ba0d0762cdf4",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 287330,
+     "source": "runs/h3-fal/cu-line-1_idle_h3.mp4"
+    }
+   ]
+  },
+  {
+   "code": "c12",
+   "variant": "a11_clip",
+   "item_code": "493ddf399c7e",
+   "images": [
+    {
+     "index": -1,
+     "sha256": "4741a8ee07cff3e851c6555d39e86411d5ecfe2d51429c026588595ec37a46e6",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 233044,
+     "source": "dataset/panels/cu-line-1.png"
+    },
+    {
+     "index": 0,
+     "sha256": "0ec4b1773c252fe53c7e35439aa9cfdf24c455855bd852fb9790b16e29043f82",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 150731,
+     "source": "runs/ltx23/cu-line-1_idle_ltx23.mp4"
+    },
+    {
+     "index": 8,
+     "sha256": "bbfc75c10a8e899c661edbcb8058a106fb150ea9e9f2aebd7c4249691359c4b8",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 158128,
+     "source": "runs/ltx23/cu-line-1_idle_ltx23.mp4"
+    },
+    {
+     "index": 16,
+     "sha256": "79b0d454cb465e0c7d0d2b451a4963c832f6da8b03d6a3feca18d74da27e233e",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 185746,
+     "source": "runs/ltx23/cu-line-1_idle_ltx23.mp4"
+    },
+    {
+     "index": 24,
+     "sha256": "dbe4baa6ce6e2b080ada45bcdce25f99d166fdfca75e947455341b8a2e176619",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 202282,
+     "source": "runs/ltx23/cu-line-1_idle_ltx23.mp4"
+    },
+    {
+     "index": 32,
+     "sha256": "8e6d08aa40e084e4703a4e51e601818a535d99e9e9887562c91e0dbc7e638cfe",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 212608,
+     "source": "runs/ltx23/cu-line-1_idle_ltx23.mp4"
+    },
+    {
+     "index": 40,
+     "sha256": "cc7094d2013f3f5ac8d7c193edf4f8746f60e7a676a3031ccf98fa7e1b6ea388",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 214133,
+     "source": "runs/ltx23/cu-line-1_idle_ltx23.mp4"
+    },
+    {
+     "index": 48,
+     "sha256": "2f6fd2d92021b747cafdf1ea76f12fe1a50740f08c99a41f05c908f0e2dccbdb",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 214698,
+     "source": "runs/ltx23/cu-line-1_idle_ltx23.mp4"
+    },
+    {
+     "index": 56,
+     "sha256": "a5c66d879157f7dfecaedf4e0826068df9554446fb8f92eddb273487f323f1c6",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 222938,
+     "source": "runs/ltx23/cu-line-1_idle_ltx23.mp4"
+    },
+    {
+     "index": 64,
+     "sha256": "c24ef62cb054c543a747d0750375a5fe8e454c7287efb03418040706b5cb4950",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 246149,
+     "source": "runs/ltx23/cu-line-1_idle_ltx23.mp4"
+    },
+    {
+     "index": 72,
+     "sha256": "98d3829bb7625ae604ae917af210b89f4e4128a5f7fd097cd597f09fac913140",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 267819,
+     "source": "runs/ltx23/cu-line-1_idle_ltx23.mp4"
+    },
+    {
+     "index": 80,
+     "sha256": "0a5f83bd8c323aa8dd8b638d7dea3a36582b1e610a543b86fcf011d497e2dfa4",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 281565,
+     "source": "runs/ltx23/cu-line-1_idle_ltx23.mp4"
+    },
+    {
+     "index": 88,
+     "sha256": "4958d9311056026f9505eeb8ae6868fc54efdc80676b56cba8176840b79e95f1",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 290402,
+     "source": "runs/ltx23/cu-line-1_idle_ltx23.mp4"
+    },
+    {
+     "index": 96,
+     "sha256": "34e2d68a1f6d54c724510c807f913debe791b552007e7a750b91cdd7907d1ee8",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 300514,
+     "source": "runs/ltx23/cu-line-1_idle_ltx23.mp4"
+    },
+    {
+     "index": 104,
+     "sha256": "39cd5561a56605c7fbe6cc1513334375791418bb52e78f7f4460f5c52c358e23",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 308635,
+     "source": "runs/ltx23/cu-line-1_idle_ltx23.mp4"
+    },
+    {
+     "index": 112,
+     "sha256": "697422ba4a566e6625610bf8ff543c284614f2d491107bcd1eb232964b326958",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 310781,
+     "source": "runs/ltx23/cu-line-1_idle_ltx23.mp4"
+    },
+    {
+     "index": 120,
+     "sha256": "d7191f6bbafb78f06121e7349886ec1ee068c795fe7f4d091443f506253a24e4",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 308701,
+     "source": "runs/ltx23/cu-line-1_idle_ltx23.mp4"
+    }
+   ]
+  },
+  {
+   "code": "c13",
+   "variant": "a11_clip",
+   "item_code": "91657b9ed797",
+   "images": [
+    {
+     "index": -1,
+     "sha256": "828d59e6f8b072a58a03983bf5eea0a73a8dc97a1b65863cc8f6573847e7039d",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 522378,
+     "source": "dataset/panels/est-black-1.png"
+    },
+    {
+     "index": 0,
+     "sha256": "ef66d253a99e62a0c782a3c507a333bd212f5629489c248399dde0b91c92cdf9",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 266943,
+     "source": "runs/wan22/est-black-1_campush_wan22.mp4"
+    },
+    {
+     "index": 8,
+     "sha256": "303be5c153ad7e6f23576a8c6302a7e193f252321871fde2d3ba26080369c65f",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 303775,
+     "source": "runs/wan22/est-black-1_campush_wan22.mp4"
+    },
+    {
+     "index": 16,
+     "sha256": "195849a31cd81644823bd4bf4c97948266d7b6cdb81e1edf3b899a6e442dfc42",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 324401,
+     "source": "runs/wan22/est-black-1_campush_wan22.mp4"
+    },
+    {
+     "index": 24,
+     "sha256": "6e48b4c4446111e466bf881f3f0b8b6cfd12a1f26f7d23b6c82c2ee18e9db64a",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 328565,
+     "source": "runs/wan22/est-black-1_campush_wan22.mp4"
+    },
+    {
+     "index": 32,
+     "sha256": "49d07ffab12d0f02915b0149afc5d71f99e667781ec3384d24f3aae281ee6553",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 349240,
+     "source": "runs/wan22/est-black-1_campush_wan22.mp4"
+    },
+    {
+     "index": 40,
+     "sha256": "fbac822f7612c0cd8a18290be184202c8e47528762f85cd0c4daa7c020937356",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 350327,
+     "source": "runs/wan22/est-black-1_campush_wan22.mp4"
+    },
+    {
+     "index": 48,
+     "sha256": "0aced680789a853cc31f7c7dea5e4951e3519a5bb77dfa74679b9de81c49e67e",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 356819,
+     "source": "runs/wan22/est-black-1_campush_wan22.mp4"
+    },
+    {
+     "index": 56,
+     "sha256": "2a978690f43cb26234be920e96e33a88417718c3dba45350bdd55b969e264030",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 357018,
+     "source": "runs/wan22/est-black-1_campush_wan22.mp4"
+    },
+    {
+     "index": 64,
+     "sha256": "6bbd2f083c77a105fc155e7907f13a142bbd01e979fa845cdab665a8d225b65a",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 353287,
+     "source": "runs/wan22/est-black-1_campush_wan22.mp4"
+    },
+    {
+     "index": 72,
+     "sha256": "4722283c804bf5f6f30661e3aae24f953fc257bd1ee22863b75421ef75cfe9c3",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 352522,
+     "source": "runs/wan22/est-black-1_campush_wan22.mp4"
+    },
+    {
+     "index": 80,
+     "sha256": "15dd867cb59b3ad74b8244c5cf68a36546df56a3ffc2e1983d838853dbeb4752",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 354393,
+     "source": "runs/wan22/est-black-1_campush_wan22.mp4"
+    },
+    {
+     "index": 88,
+     "sha256": "04be07c2f6e2355ef0f5bb1dcdd5d375cf5348f9b3fc2ffe99ae2e3ba2c6fcb1",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 355889,
+     "source": "runs/wan22/est-black-1_campush_wan22.mp4"
+    },
+    {
+     "index": 96,
+     "sha256": "c2c7df3ea84e2ec486763afb82f8e0411f207484ba5bc8fbbbe180c15311b526",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 354670,
+     "source": "runs/wan22/est-black-1_campush_wan22.mp4"
+    },
+    {
+     "index": 104,
+     "sha256": "fb30be884184f6e5ae48cf79f3952091421876d9512b9555e7c04450abfa0388",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 354143,
+     "source": "runs/wan22/est-black-1_campush_wan22.mp4"
+    },
+    {
+     "index": 112,
+     "sha256": "8ad92c4705d6e7aa04d0aa761a4f0e79f682dc6b765506266092a9e7f2c45bcc",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 353965,
+     "source": "runs/wan22/est-black-1_campush_wan22.mp4"
+    },
+    {
+     "index": 120,
+     "sha256": "2b7144cf3589ba5256ea23241b7657957bc47be823f05d27c3ee80fed662f919",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 354226,
+     "source": "runs/wan22/est-black-1_campush_wan22.mp4"
+    }
+   ]
+  },
+  {
+   "code": "c14",
+   "variant": "a11_clip",
+   "item_code": "1e050072b8a0",
+   "images": [
+    {
+     "index": -1,
+     "sha256": "b8cec672b224d1fbfb81e240798dd10eee7826105d691cb395dcd9231a0c8526",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 439123,
+     "source": "dataset/panels/act-line-2.png"
+    },
+    {
+     "index": 0,
+     "sha256": "fd0c2690e590320a00774e9979e2b62e79cf8fd90908d4e3ce77e8288f9f7636",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 392997,
+     "source": "runs/gen4_turbo/act-line-2_burst_gen4t.mp4"
+    },
+    {
+     "index": 8,
+     "sha256": "b934b8a1aa664a32fb86bb91be3393779eda9afe48c1eeb6750ea30d9547a9bb",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 409898,
+     "source": "runs/gen4_turbo/act-line-2_burst_gen4t.mp4"
+    },
+    {
+     "index": 16,
+     "sha256": "b881ceb584e05345cba5c293728cb3183e9b590cae0bacb949e1cf52a570bb6f",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 417845,
+     "source": "runs/gen4_turbo/act-line-2_burst_gen4t.mp4"
+    },
+    {
+     "index": 24,
+     "sha256": "e2551de296a6fe829b9985637dca549338aabbe24116b97d2711cea801bd2c6e",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 423586,
+     "source": "runs/gen4_turbo/act-line-2_burst_gen4t.mp4"
+    },
+    {
+     "index": 32,
+     "sha256": "d874581b056f00e00bbf4cda4e429701e2fa427851856106958941e5f8f06c5f",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 426696,
+     "source": "runs/gen4_turbo/act-line-2_burst_gen4t.mp4"
+    },
+    {
+     "index": 40,
+     "sha256": "fa2e27f0cd382771795c3f34e03b18ad4d6f869655c4a78d8cdf555be02e4cd5",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 426998,
+     "source": "runs/gen4_turbo/act-line-2_burst_gen4t.mp4"
+    },
+    {
+     "index": 48,
+     "sha256": "9189687a9c6a23b323709b8e6f42be06501878885f7e7bbea5cc8f3d1bc54ac2",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 428349,
+     "source": "runs/gen4_turbo/act-line-2_burst_gen4t.mp4"
+    },
+    {
+     "index": 56,
+     "sha256": "d0ec8c69a604c301c2be357495dd326e0045fda335c587f3d5d996a9ecf5b963",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 432169,
+     "source": "runs/gen4_turbo/act-line-2_burst_gen4t.mp4"
+    },
+    {
+     "index": 64,
+     "sha256": "0889929fd1c4fc4ebc05ab825a92d5b51fa54ae67dcc5a4388575ca4cbe48a94",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 433955,
+     "source": "runs/gen4_turbo/act-line-2_burst_gen4t.mp4"
+    },
+    {
+     "index": 72,
+     "sha256": "9965aa3d0022a42f1d226cf836ddf61753c4897975f5c4e2fe8f5a41c2752a77",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 435021,
+     "source": "runs/gen4_turbo/act-line-2_burst_gen4t.mp4"
+    },
+    {
+     "index": 80,
+     "sha256": "0d41d2871e2d6e9d09bb708c5cac129c289c9807e71382092a767d483e76e7ca",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 433204,
+     "source": "runs/gen4_turbo/act-line-2_burst_gen4t.mp4"
+    },
+    {
+     "index": 88,
+     "sha256": "09391a011a2ec86a597f2a2d6a221e4a73688ecda0181832d972244507b93cbb",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 432402,
+     "source": "runs/gen4_turbo/act-line-2_burst_gen4t.mp4"
+    },
+    {
+     "index": 96,
+     "sha256": "f4b29bee7b3b184e7094a7c5894315dbfb6263354bab58d8079e477efa0dabfd",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 433895,
+     "source": "runs/gen4_turbo/act-line-2_burst_gen4t.mp4"
+    },
+    {
+     "index": 104,
+     "sha256": "c49932c36de377664184d01679df4d014935eaddb29c21c96e2205818fa5dd44",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 434447,
+     "source": "runs/gen4_turbo/act-line-2_burst_gen4t.mp4"
+    },
+    {
+     "index": 112,
+     "sha256": "e50e013aeca208f256245df4bd8f8e3ffdf3113ea514bc460bfac109fa151fd5",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 434846,
+     "source": "runs/gen4_turbo/act-line-2_burst_gen4t.mp4"
+    },
+    {
+     "index": 120,
+     "sha256": "2a1389e8c5cc188237f22ecb2de6802fcb79a711b0d7a1ec859d8540453f5298",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 437923,
+     "source": "runs/gen4_turbo/act-line-2_burst_gen4t.mp4"
+    }
+   ]
+  },
+  {
+   "code": "c15",
+   "variant": "a11_clip",
+   "item_code": "be2128ca3d75",
+   "images": [
+    {
+     "index": -1,
+     "sha256": "eee4a49004f2d434a8d26a55660a40c8bc65f995294152dee7959bf3a5c727cd",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 425644,
+     "source": "dataset/panels/act-line-1.png"
+    },
+    {
+     "index": 0,
+     "sha256": "b506cb3ff00d2b422a9d1df0f79c2aa6d6d0ec86eb990f58400208f71af4f10a",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 221201,
+     "source": "runs/wan22/act-line-1_idle_wan22.mp4"
+    },
+    {
+     "index": 8,
+     "sha256": "74e65e589786f1e59144b016bee65b96f68c104f9292f695280d787d33041ed1",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 226988,
+     "source": "runs/wan22/act-line-1_idle_wan22.mp4"
+    },
+    {
+     "index": 16,
+     "sha256": "ed436d59014ff7985c175143780875e1e51dc4f781816082468a6bb7ac0c3118",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 231631,
+     "source": "runs/wan22/act-line-1_idle_wan22.mp4"
+    },
+    {
+     "index": 24,
+     "sha256": "afa2ac8c5b224e2761e8a6f87c5c2ccb4aef798822d41832d0bdc0b1b5dc2a6c",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 233133,
+     "source": "runs/wan22/act-line-1_idle_wan22.mp4"
+    },
+    {
+     "index": 32,
+     "sha256": "5a9ff9de5e26f3343f7f48c11932116ac5e97d551b4fe88dd30e10aacf3727c9",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 234961,
+     "source": "runs/wan22/act-line-1_idle_wan22.mp4"
+    },
+    {
+     "index": 40,
+     "sha256": "fa32cf3903eeaab37a97c3725a861fdd5a5bce3aa4d1c5e95ce29f1452656def",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 237924,
+     "source": "runs/wan22/act-line-1_idle_wan22.mp4"
+    },
+    {
+     "index": 48,
+     "sha256": "c9d827b40f6b34e732d68b8df6afdb06c44c8e25ac6e1cef33d55870215ca0d1",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 241667,
+     "source": "runs/wan22/act-line-1_idle_wan22.mp4"
+    },
+    {
+     "index": 56,
+     "sha256": "4f183ffbd57af94b1175f725d62c548838486db4115755f7c2686df18b8f26e2",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 244173,
+     "source": "runs/wan22/act-line-1_idle_wan22.mp4"
+    },
+    {
+     "index": 64,
+     "sha256": "f44621249924ea356544a73d4b36fae80a33d1636ce0c333b69e9c313bcb1ccd",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 245873,
+     "source": "runs/wan22/act-line-1_idle_wan22.mp4"
+    },
+    {
+     "index": 72,
+     "sha256": "43f997b5dffac882f858382556cf219352af5b848c1edc990fd2d7c21ee6a295",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 248064,
+     "source": "runs/wan22/act-line-1_idle_wan22.mp4"
+    },
+    {
+     "index": 80,
+     "sha256": "2bc6d1fcbde09c05cf98a035f1017684b98dcf15d2f544da7d96b8f6a6cf9b75",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 248619,
+     "source": "runs/wan22/act-line-1_idle_wan22.mp4"
+    },
+    {
+     "index": 88,
+     "sha256": "aac2e1d4f0d769dda855e797cf2d540f3416bdd7a7a23d424b341c47eec89343",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 248955,
+     "source": "runs/wan22/act-line-1_idle_wan22.mp4"
+    },
+    {
+     "index": 96,
+     "sha256": "ade6a6830491d47fc5a50db42f85fc8257316f97d3871e9a1e1282b673ae10a0",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 249405,
+     "source": "runs/wan22/act-line-1_idle_wan22.mp4"
+    },
+    {
+     "index": 104,
+     "sha256": "1ccf08b58358c910904e390f0e2433e4f97aef3952eb33946a19af858ac445a0",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 249256,
+     "source": "runs/wan22/act-line-1_idle_wan22.mp4"
+    },
+    {
+     "index": 112,
+     "sha256": "0e2709d55b416348216822d2778c1f551d14c1c00bb41cd07e8446c230786a0b",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 249495,
+     "source": "runs/wan22/act-line-1_idle_wan22.mp4"
+    },
+    {
+     "index": 120,
+     "sha256": "f6d7e845ed289da402185bd0d421a088f35564434c989f463ccc7a5d99475780",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 249831,
+     "source": "runs/wan22/act-line-1_idle_wan22.mp4"
+    }
+   ]
+  },
+  {
+   "code": "c16",
+   "variant": "a11_clip",
+   "item_code": "3d1a6112fde0",
+   "images": [
+    {
+     "index": -1,
+     "sha256": "656babe0afb6645d373f31856178b1183deb65bfb2df617b878d22d5224f5c52",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 469436,
+     "source": "dataset/panels/act-black-2.png"
+    },
+    {
+     "index": 0,
+     "sha256": "b34aa31b242c26b82bd1d3f6afc37468b867048d6d8e645d63529c44baf559cb",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 365470,
+     "source": "runs/gen4_turbo/act-black-2_idle_gen4t.mp4"
+    },
+    {
+     "index": 8,
+     "sha256": "0441188b52f86c7140c951f39b85b0ea77d4ec25ba09675295c0bd0c982d020e",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 358897,
+     "source": "runs/gen4_turbo/act-black-2_idle_gen4t.mp4"
+    },
+    {
+     "index": 16,
+     "sha256": "53f1c3c355df2a2a9496c2c454d77b36f1fadb4c8e427005232abf4dda382b99",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 356927,
+     "source": "runs/gen4_turbo/act-black-2_idle_gen4t.mp4"
+    },
+    {
+     "index": 24,
+     "sha256": "2779f87fb433a1c4d824d80b8150053e08d047de6bd88c0e75458d30cdae3860",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 358961,
+     "source": "runs/gen4_turbo/act-black-2_idle_gen4t.mp4"
+    },
+    {
+     "index": 32,
+     "sha256": "468ae2fab8fe2ab1b72c66065fb4fbced21ae83e554ceb946660e9f135c0395e",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 360292,
+     "source": "runs/gen4_turbo/act-black-2_idle_gen4t.mp4"
+    },
+    {
+     "index": 40,
+     "sha256": "f3688c9d7e4fa7f8bae56ebf3e2ce769258bee68e5cf5b50fbdd935370e2ea9e",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 363738,
+     "source": "runs/gen4_turbo/act-black-2_idle_gen4t.mp4"
+    },
+    {
+     "index": 48,
+     "sha256": "271a08af62bb963da1fa00650b6b4ee10f9840d0042c5536096d8cc194de0ee2",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 363055,
+     "source": "runs/gen4_turbo/act-black-2_idle_gen4t.mp4"
+    },
+    {
+     "index": 56,
+     "sha256": "5734c9589173229138293d24e98ccecc10f9477a47311d23ae20c6bc250f291c",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 360088,
+     "source": "runs/gen4_turbo/act-black-2_idle_gen4t.mp4"
+    },
+    {
+     "index": 64,
+     "sha256": "a65e9027d76e32f8ca737f6459292a1b7a8fdb1aee656881671db407a7d2a28d",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 360470,
+     "source": "runs/gen4_turbo/act-black-2_idle_gen4t.mp4"
+    },
+    {
+     "index": 72,
+     "sha256": "c73ec5034dd8b7d022154464cf87a16716f08919e4005970416a5abac2fa177b",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 359228,
+     "source": "runs/gen4_turbo/act-black-2_idle_gen4t.mp4"
+    },
+    {
+     "index": 80,
+     "sha256": "745306bfc0c54707ea3a671d715d8dab95c0a8ff5b89607fdfdd94e3df986a9f",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 359465,
+     "source": "runs/gen4_turbo/act-black-2_idle_gen4t.mp4"
+    },
+    {
+     "index": 88,
+     "sha256": "0a8761de2ef4b3db15f6e397d18c08d03cb14f191a82b566c1244ac9a462a696",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 358790,
+     "source": "runs/gen4_turbo/act-black-2_idle_gen4t.mp4"
+    },
+    {
+     "index": 96,
+     "sha256": "1565fa26b09989ba6473485d3a2398ab1a35f64d24b479a121d95fce4139bf92",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 356885,
+     "source": "runs/gen4_turbo/act-black-2_idle_gen4t.mp4"
+    },
+    {
+     "index": 104,
+     "sha256": "83a34428137cc352b8428a89eddff21a0901f10811d89e6d8c5b19506ec09345",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 356812,
+     "source": "runs/gen4_turbo/act-black-2_idle_gen4t.mp4"
+    },
+    {
+     "index": 112,
+     "sha256": "d1e88980e87efa82b9c62943db564fe9001511962d6c3a28faacdbb8990b251d",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 356149,
+     "source": "runs/gen4_turbo/act-black-2_idle_gen4t.mp4"
+    },
+    {
+     "index": 120,
+     "sha256": "b29275443271500161b097e5dc2adbee34c09d17ba2f9d9b9accf7d497d2066e",
+     "size": [
+      768,
+      432
+     ],
+     "bytes": 355487,
+     "source": "runs/gen4_turbo/act-black-2_idle_gen4t.mp4"
+    }
+   ]
+  },
+  {
+   "code": "c17",
+   "variant": "a11_clip",
+   "item_code": "599e108a3e03",
+   "images": [
+    {
+     "index": -1,
+     "sha256": "9cffc77d5d93be399a2baa4496792dd113a6197e50fce8e0211757411ea07c51",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 986906,
+     "source": "dataset/panels/cu-tone-3.png"
+    },
+    {
+     "index": 0,
+     "sha256": "45d401d53b8dfa042532335a198ca6494acf3322fb4df868b78e8b1128385fdb",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 750134,
+     "source": "runs/h3-fal/cu-tone-3_idle_h3.mp4"
+    },
+    {
+     "index": 8,
+     "sha256": "0c451a7851c119b76409d177ea7b441d76e556075b537c40cae6a09cb38408c1",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 753973,
+     "source": "runs/h3-fal/cu-tone-3_idle_h3.mp4"
+    },
+    {
+     "index": 16,
+     "sha256": "14086e6ae5972ab4ef9ca60d284fe082c7f6d1485c217a55525ba0a12d0d7974",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 762705,
+     "source": "runs/h3-fal/cu-tone-3_idle_h3.mp4"
+    },
+    {
+     "index": 25,
+     "sha256": "50c2e7c11f344c094931be8fa78f901e37ee0104530c6331b3b828a28df5a04c",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 759297,
+     "source": "runs/h3-fal/cu-tone-3_idle_h3.mp4"
+    },
+    {
+     "index": 33,
+     "sha256": "6dfcc5a1a8ead4af48126d64a587539b99c40bf6ba87dcee2af6d8f3609b54f4",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 764377,
+     "source": "runs/h3-fal/cu-tone-3_idle_h3.mp4"
+    },
+    {
+     "index": 41,
+     "sha256": "0ab26a8200def5f937db49009398eaf544e694316e582683bff2ffcd329386e7",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 756396,
+     "source": "runs/h3-fal/cu-tone-3_idle_h3.mp4"
+    },
+    {
+     "index": 49,
+     "sha256": "3f5c72b6366b10f47f5b7243f5cfa66259abdacd0c743c6e87233b7bffff10ce",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 733409,
+     "source": "runs/h3-fal/cu-tone-3_idle_h3.mp4"
+    },
+    {
+     "index": 57,
+     "sha256": "f47db25399e274affc8b92475f52d2f47708b98f358381462a3a38899758070b",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 732938,
+     "source": "runs/h3-fal/cu-tone-3_idle_h3.mp4"
+    },
+    {
+     "index": 66,
+     "sha256": "a72dfc3d970a3fc26374e3d7dcd2e2582a98feeaea2a9dd64f0bb769a5a72f90",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 738322,
+     "source": "runs/h3-fal/cu-tone-3_idle_h3.mp4"
+    },
+    {
+     "index": 74,
+     "sha256": "7cc68d6174dec2bb8aa944b1c0fbbc713959ce0aafd2b8bda4a6fcfefbf36d00",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 726127,
+     "source": "runs/h3-fal/cu-tone-3_idle_h3.mp4"
+    },
+    {
+     "index": 82,
+     "sha256": "ea28426600b099e4e430f2be0be4c7243a7e8d90eb80fe62b8a2a30e86df9b3d",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 737321,
+     "source": "runs/h3-fal/cu-tone-3_idle_h3.mp4"
+    },
+    {
+     "index": 90,
+     "sha256": "298dd5c8bdbdb1c6975b1bbcd36b37e554aca7685e5f9f80b14e6dc9ab62b13e",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 844418,
+     "source": "runs/h3-fal/cu-tone-3_idle_h3.mp4"
+    },
+    {
+     "index": 98,
+     "sha256": "afea7e2ec9b13c5e51260920b8642454aac6b3749047f905143d1e6e418f3e59",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 800467,
+     "source": "runs/h3-fal/cu-tone-3_idle_h3.mp4"
+    },
+    {
+     "index": 107,
+     "sha256": "f1d02c9137d3079caf1ad91a4c3b6d4da9450b5a0c372fae78560d47c26b6a7c",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 731474,
+     "source": "runs/h3-fal/cu-tone-3_idle_h3.mp4"
+    },
+    {
+     "index": 115,
+     "sha256": "c31f2ec91ab0095e4ff1088bb19eadf9a52ede8117678b7373a3f7b181240b54",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 329022,
+     "source": "runs/h3-fal/cu-tone-3_idle_h3.mp4"
+    },
+    {
+     "index": 123,
+     "sha256": "56fe9bfa6752b9ce18d3b3a4af51dcba4cfe4de46ffd0cddbe222b82fb5b87e0",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 327970,
+     "source": "runs/h3-fal/cu-tone-3_idle_h3.mp4"
+    }
+   ]
+  },
+  {
+   "code": "c18",
+   "variant": "a11_clip",
+   "item_code": "ea69d8f851ee",
+   "images": [
+    {
+     "index": -1,
+     "sha256": "aff4aaca4a3f63bb4f948eab8154581ad1fe9b8e36221452f7605e2aa81a3a5c",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 495766,
+     "source": "dataset/panels/est-line-2.png"
+    },
+    {
+     "index": 0,
+     "sha256": "07c9d1a33dae8833a0919fe1fb708c28c30e78b21f3ae1f7e505b5628264eabb",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 418790,
+     "source": "runs/h3-fal/est-line-2_burst_h3.mp4"
+    },
+    {
+     "index": 8,
+     "sha256": "5fbad0475793c01099e81085966558ca65185957306465dbec1360eaf65b1dbf",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 424254,
+     "source": "runs/h3-fal/est-line-2_burst_h3.mp4"
+    },
+    {
+     "index": 16,
+     "sha256": "ecd46073e5bce542f6bc07e96dc51defbfb7fe18ece42a4581dc40d412c77548",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 436587,
+     "source": "runs/h3-fal/est-line-2_burst_h3.mp4"
+    },
+    {
+     "index": 25,
+     "sha256": "bf2a79062a27225467bb488f7536ed872a1601a7c3154c70ef2f2e14fecf2003",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 429191,
+     "source": "runs/h3-fal/est-line-2_burst_h3.mp4"
+    },
+    {
+     "index": 33,
+     "sha256": "927656aea0470dcd8324351a71038e80c64d8890aa56904288fcff0044b40f61",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 428334,
+     "source": "runs/h3-fal/est-line-2_burst_h3.mp4"
+    },
+    {
+     "index": 41,
+     "sha256": "27325f308375a9208bffceb90f6b3c837447f1e333facfc7c720399102b35594",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 524177,
+     "source": "runs/h3-fal/est-line-2_burst_h3.mp4"
+    },
+    {
+     "index": 49,
+     "sha256": "5d3de67d0d329f7f1363f9735f1904695d9a434b3518d95ce059b10b2d1664e3",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 523732,
+     "source": "runs/h3-fal/est-line-2_burst_h3.mp4"
+    },
+    {
+     "index": 57,
+     "sha256": "b3eb74d7e2a5b333b4d088d0912e79923b03ef9a0126a5013771d8a0eb97a6a3",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 538987,
+     "source": "runs/h3-fal/est-line-2_burst_h3.mp4"
+    },
+    {
+     "index": 66,
+     "sha256": "531890893bbbabe13822dd878b9ccc69e10a295ec8374cec67e9b303d6edadaa",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 559333,
+     "source": "runs/h3-fal/est-line-2_burst_h3.mp4"
+    },
+    {
+     "index": 74,
+     "sha256": "4fd0ef7afd890cefad53e7ca8d26a0d6318768fb86e1650aa86a87afccaf6e0f",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 564022,
+     "source": "runs/h3-fal/est-line-2_burst_h3.mp4"
+    },
+    {
+     "index": 82,
+     "sha256": "44fd8434a8ac03fd06a604056bb1afeb5ead7d34e81b835e93e0aa352d8e8204",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 558236,
+     "source": "runs/h3-fal/est-line-2_burst_h3.mp4"
+    },
+    {
+     "index": 90,
+     "sha256": "a3364bcc430907ea849a5b783c922c160cb4b7c0df21ebbab1d47e871a00dd67",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 567687,
+     "source": "runs/h3-fal/est-line-2_burst_h3.mp4"
+    },
+    {
+     "index": 98,
+     "sha256": "387ecb1c8bc5f3e3edc776f1cf757fefa16226c2b31f9d6fa8c55c9c6d9ad34a",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 554729,
+     "source": "runs/h3-fal/est-line-2_burst_h3.mp4"
+    },
+    {
+     "index": 107,
+     "sha256": "9293bf650423f7902e6d59644f5c885d9cb2ba0c8b71fa66ad1683df4cf219fb",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 548541,
+     "source": "runs/h3-fal/est-line-2_burst_h3.mp4"
+    },
+    {
+     "index": 115,
+     "sha256": "3ae19dc8af59151aa4079b6a93b51284d7bbb1f01f529fec30806bacefd2db7f",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 555171,
+     "source": "runs/h3-fal/est-line-2_burst_h3.mp4"
+    },
+    {
+     "index": 123,
+     "sha256": "2063c1239e68e7cf8d22f3facc66adb62c27667b23d0ef0a56d2c132bfb459c1",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 556240,
+     "source": "runs/h3-fal/est-line-2_burst_h3.mp4"
+    }
+   ]
+  },
+  {
+   "code": "c19",
+   "variant": "a11_clip",
+   "item_code": "b7fb1e94fac5",
+   "images": [
+    {
+     "index": -1,
+     "sha256": "c10debb77e724857bb6758047c96d974a090e6bd7f12df0738ab644a6c60325f",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 401425,
+     "source": "dataset/panels/cu-black-3.png"
+    },
+    {
+     "index": 0,
+     "sha256": "24b60a5d73d3c9495bd82ae352570b1dff87977e442fa090cf64f893ffe80e20",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 230075,
+     "source": "runs/wan22/cu-black-3_burst_wan22.mp4"
+    },
+    {
+     "index": 8,
+     "sha256": "68fc3fef8312a20be2fc53bee7eb1d0f34583372b5e30c315de840adbf9f7749",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 279309,
+     "source": "runs/wan22/cu-black-3_burst_wan22.mp4"
+    },
+    {
+     "index": 16,
+     "sha256": "252b16a6b70e3a984132603a7566f60aab15d532f64e188b9b23ec355b780d52",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 286389,
+     "source": "runs/wan22/cu-black-3_burst_wan22.mp4"
+    },
+    {
+     "index": 24,
+     "sha256": "c504bca2816dec9929efc92c09f03db7872f9dce21ee2b682458a4214c6e2449",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 289329,
+     "source": "runs/wan22/cu-black-3_burst_wan22.mp4"
+    },
+    {
+     "index": 32,
+     "sha256": "370cd45c6104ae26abe2e09cec7bc104b445cf14648667ecd5a904ce24490219",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 291278,
+     "source": "runs/wan22/cu-black-3_burst_wan22.mp4"
+    },
+    {
+     "index": 40,
+     "sha256": "0042cfb0a13c5147265e775c2e780a3f173ce4ad38bc859d3d6aa648b0d38a76",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 290644,
+     "source": "runs/wan22/cu-black-3_burst_wan22.mp4"
+    },
+    {
+     "index": 48,
+     "sha256": "44d5780f08c436300a7d5b1b2c10091bdd53ffc345706d302d1a891c6efe3d88",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 295674,
+     "source": "runs/wan22/cu-black-3_burst_wan22.mp4"
+    },
+    {
+     "index": 56,
+     "sha256": "f210a44bebacdcb7f4be202e482fe5ddcbcbb415eb5a191fee6c9a456cfad0fe",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 298625,
+     "source": "runs/wan22/cu-black-3_burst_wan22.mp4"
+    },
+    {
+     "index": 64,
+     "sha256": "c0d1c9a009f4f9e24eb803129142c14da5691952b5ceecb5e53777a9f00b3f75",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 287053,
+     "source": "runs/wan22/cu-black-3_burst_wan22.mp4"
+    },
+    {
+     "index": 72,
+     "sha256": "a5dac0113c65e4904568cb192dc656281025b569244f60f3310d5f3910d6ded0",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 283252,
+     "source": "runs/wan22/cu-black-3_burst_wan22.mp4"
+    },
+    {
+     "index": 80,
+     "sha256": "e3c453f436be0bd500613ddb00649150c8b84b869701acea2b256660d5774b64",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 290687,
+     "source": "runs/wan22/cu-black-3_burst_wan22.mp4"
+    },
+    {
+     "index": 88,
+     "sha256": "9babd55f04d823318643df831c3099f4231c2d4b3facf9b0305391eada65c97c",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 294235,
+     "source": "runs/wan22/cu-black-3_burst_wan22.mp4"
+    },
+    {
+     "index": 96,
+     "sha256": "4ddef7f8d71b8fe20c2f9fca940ddfc28e0810af3c5542010a5ab76e8a45bd80",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 285049,
+     "source": "runs/wan22/cu-black-3_burst_wan22.mp4"
+    },
+    {
+     "index": 104,
+     "sha256": "4ae2170337d3e642a42fcd43b3abe8243b1be2ba2d99d309ad18c1320ae100a0",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 283653,
+     "source": "runs/wan22/cu-black-3_burst_wan22.mp4"
+    },
+    {
+     "index": 112,
+     "sha256": "963f403b5b68566ac2c69227f01661d90b263658efd9d9847f267d2664be6c73",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 291287,
+     "source": "runs/wan22/cu-black-3_burst_wan22.mp4"
+    },
+    {
+     "index": 120,
+     "sha256": "444e97aacfb812df87abf5d83e777cad30b1337fcbdbba2732b4de250ea2ec0a",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 292611,
+     "source": "runs/wan22/cu-black-3_burst_wan22.mp4"
+    }
+   ]
+  },
+  {
+   "code": "c20",
+   "variant": "a11_clip",
+   "item_code": "0a659f65bc7e",
+   "images": [
+    {
+     "index": -1,
+     "sha256": "513a2619be7baad05d3ba8844fb43dd6488444db2f4aa03476ae1d940ce65db8",
+     "size": [
+      768,
+      439
+     ],
+     "bytes": 488685,
+     "source": "dataset/panels/chain-est-cosmic-1.png"
+    },
+    {
+     "index": 0,
+     "sha256": "62f9cc3903467af098281723ae63fa0ad829c6b4df6aaf40b8aa8f7001a205cc",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 347727,
+     "source": "runs/ltx23/chain-est-cosmic-1_burst_ltx23.mp4"
+    },
+    {
+     "index": 8,
+     "sha256": "92165396d50e5c2582d9e6b42011c02388c0d83dd388de189e53b4ed1c2cd30f",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 291403,
+     "source": "runs/ltx23/chain-est-cosmic-1_burst_ltx23.mp4"
+    },
+    {
+     "index": 16,
+     "sha256": "c5b7c06cd349b5f5e1ca60edebf26c9682e712696672ca7a3f3b40c0a72f6e86",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 294619,
+     "source": "runs/ltx23/chain-est-cosmic-1_burst_ltx23.mp4"
+    },
+    {
+     "index": 24,
+     "sha256": "d4ab716dec1da7608de3c81ddd6d90a5c649ae9f2a36d74d53387bfd2f094829",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 309357,
+     "source": "runs/ltx23/chain-est-cosmic-1_burst_ltx23.mp4"
+    },
+    {
+     "index": 32,
+     "sha256": "ed10aabec851c6b2c214e6805ff675b1db05f77915e41905683062e5190940cd",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 293176,
+     "source": "runs/ltx23/chain-est-cosmic-1_burst_ltx23.mp4"
+    },
+    {
+     "index": 40,
+     "sha256": "0f31693469a3b0cdc53a95bc459d160f706ea61b5c3cda07ddea407b8a1d4b44",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 263260,
+     "source": "runs/ltx23/chain-est-cosmic-1_burst_ltx23.mp4"
+    },
+    {
+     "index": 48,
+     "sha256": "ba28b39975abbbc1a0eae804a6bf162546f657b6ab6fd518d81e96ceb0fb00af",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 290138,
+     "source": "runs/ltx23/chain-est-cosmic-1_burst_ltx23.mp4"
+    },
+    {
+     "index": 56,
+     "sha256": "f0609269da5b2fdf7ec8099cb571b950e3ebe27475057dde406f84fcb8e9ce4f",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 448808,
+     "source": "runs/ltx23/chain-est-cosmic-1_burst_ltx23.mp4"
+    },
+    {
+     "index": 64,
+     "sha256": "ffab5349f053672e5043eb2f0e8bf1d1dce1974b8677c5d9356e5dbe547cdd2f",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 513938,
+     "source": "runs/ltx23/chain-est-cosmic-1_burst_ltx23.mp4"
+    },
+    {
+     "index": 72,
+     "sha256": "6c643bc0ac874d07b400c702af9b33727d9a115b7d10a3292d5328ac11eca54f",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 359711,
+     "source": "runs/ltx23/chain-est-cosmic-1_burst_ltx23.mp4"
+    },
+    {
+     "index": 80,
+     "sha256": "10c3ed8b7f3af1f300dd379bc1ed800cca31d46ec56fc1c1885e13e18531cbd0",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 363099,
+     "source": "runs/ltx23/chain-est-cosmic-1_burst_ltx23.mp4"
+    },
+    {
+     "index": 88,
+     "sha256": "3e015e4c76d7e6d3e8f73188021dbd3dc652930effa98b94184fd444722b8da6",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 365931,
+     "source": "runs/ltx23/chain-est-cosmic-1_burst_ltx23.mp4"
+    },
+    {
+     "index": 96,
+     "sha256": "a19783c16ecf3063b4feffb48adf6200f06bb4dedc123333642f26041e3ba300",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 368433,
+     "source": "runs/ltx23/chain-est-cosmic-1_burst_ltx23.mp4"
+    },
+    {
+     "index": 104,
+     "sha256": "4dddb8213675eb5080d9cd57076d12f8e9dd96fd0aaf75db15bc53a4d1bcc62d",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 369249,
+     "source": "runs/ltx23/chain-est-cosmic-1_burst_ltx23.mp4"
+    },
+    {
+     "index": 112,
+     "sha256": "21bd6751b8005787a5fe12258b77f800a1b65ca49d08fabbcecf15ef69112fd5",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 370203,
+     "source": "runs/ltx23/chain-est-cosmic-1_burst_ltx23.mp4"
+    },
+    {
+     "index": 120,
+     "sha256": "649bd67931ed69c3fc395682d4fc2e29f74284fd1448df5cd36800db419df6b4",
+     "size": [
+      768,
+      422
+     ],
+     "bytes": 370441,
+     "source": "runs/ltx23/chain-est-cosmic-1_burst_ltx23.mp4"
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "items": 20,
+  "images": 340,
+  "bytes": 142311512
+ }
+}

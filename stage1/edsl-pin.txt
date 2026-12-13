@@ -1,0 +1,16 @@
+edsl 1.0.9
+wheel: edsl-1.0.9-py3-none-any.whl
+wheel sha256: 3189653bff2691d9495607136338cd431bab0bd0c5344d354e12323df7e2674a
+pinned: 2026-12-03 (the newest PyPI release on that day)
+python: 3.12.10 (macOS, arm64; the wheels in edsl-requirements.txt are this platform's)
+install: stage1/.venv-edsl/bin/pip install --require-hashes --no-deps -r stage1/edsl-requirements.txt
+packages pinned: 52, each with the sha256 of its wheel
+
+top-level, named on purpose:
+  edsl 1.0.9
+  anthropic 0.80.0 (EDSL's own optional extra for its Anthropic service; not installed by edsl alone)
+  numpy 2.4.4 and Pillow 10.4.0 (this repository's own code imports them; same versions as the main environment)
+  pytest 9.1.1 (so tests/test_stage1_edsl.py can run in this environment)
+
+edsl's own runtime dependencies: aiohttp, click, httpx, jinja2, json-repair, nest-asyncio, platformdirs, pydantic,
+python-dotenv, pyyaml, requests, restrictedpython, rich, simpleeval, tenacity, typer; the rest of the 52 are theirs.

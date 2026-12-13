@@ -13,6 +13,10 @@ The answers are sealed here, unread. When the people's ratings are public, the a
 
 Each folder is one bundle, so each study can be opened alone. It holds the protocol (`protocol/protocol.md`), the prompts, the settings, the list of every image sent by sha256, the harness and the scoring script, all exactly as frozen (protocol hash `d6cf7ae9e5d2a978a864a9412ba1c10c249a8651ece019313ee01f57319376af`), and `SHA256SUMS`, which also lists every held-back file by name and hash. **The seal is the sha256 of `SHA256SUMS`.** `SEAL.md` gives the date, what is held back, when it will be shown, and how the run went (counts and costs only).
 
+## Stage 1 and the essay
+
+Before the opening, a rehearsal on other clips asked the same panel, and several other ways of asking, about 20 clips whose human ratings were already public: [`stage1/`](stage1/README.md), with its own frozen protocol and hash, and its write-up in [`stage1/WRITE-UP.md`](stage1/WRITE-UP.md). It is not the forecast and says nothing about the forecast's result. The essay, [*Telling a model who to be*](THESIS.md), is about what it found.
+
 ## What is held back
 
 Every raw API response, whole, and the parsed scores. Nobody has read them, the person who runs the human studies included. Within seven days of a study's human ratings appearing in StillDrawn's public release, its held-back files are committed here and checked against these hashes, and the scoring script runs once. If a study's ratings are not public by 30 Jun 2027, its files are opened anyway and its forecast is reported as unscored.

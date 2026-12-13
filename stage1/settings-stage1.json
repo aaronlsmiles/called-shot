@@ -1,0 +1,41 @@
+{
+ "stop_gbp": 40,
+ "gbp_usd_for_stop": 1.25,
+ "frozen_arm": "medium_3000_g5000",
+ "key_limit_usd": {"anthropic": 60, "openai": 25, "google": 30, "xai": 15},
+ "stage0_spent_usd_by_key": {"anthropic": 11.589, "openai": 10.038, "google": 13.681, "xai": 5.113},
+ "stage0_spent_note": "The forecast's two passes as recorded at its seal, plus its smoke test re-priced from token counts; counted against each key's limit, not against this stage's stop.",
+ "steps": ["V1", "V2", "R", "P", "C", "E", "R2", "P2"],
+ "step_names": {
+  "V1": "V pass 1",
+  "V2": "V pass 2",
+  "R": "R plain repeats",
+  "P": "P personas",
+  "C": "C cold prompt",
+  "E": "E EDSL",
+  "R2": "R2 plain repeats, second model",
+  "P2": "P2 personas, second model"
+ },
+ "runs": {
+  "V1": {"arm": "V", "vendors": ["anthropic", "openai", "google", "xai"], "runs": [1]},
+  "V2": {"arm": "V", "vendors": ["anthropic", "openai", "google", "xai"], "runs": [2]},
+  "R": {"arm": "R", "vendors": ["anthropic"], "runs": [3, 4, 5, 6]},
+  "P": {"arm": "P", "vendors": ["anthropic"], "personas": "all"},
+  "C": {"arm": "C", "vendors": ["anthropic"], "runs": [1, 2]},
+  "R2": {"arm": "R2", "vendors": ["openai"], "runs": [3, 4, 5, 6]},
+  "P2": {"arm": "P2", "vendors": ["openai"], "personas": "all"}
+ },
+ "external_steps": {"E": "stage1/edsl/state.json"},
+ "skippable": ["E", "R2", "P2"],
+ "smoke": {
+  "cells": ["act-black-2_idle_gen45", "cu-tone-3_idle_gen45"],
+  "texts": {"anthropic": "all", "openai": "personas"}
+ },
+ "edsl": {
+  "model": "claude-fable-5-2",
+  "max_tokens": 3000,
+  "price_usd_per_mtok": {"in": 8.0, "out": 40.0},
+  "cap_usd_for_run": 12.0,
+  "agents_if_over_cap": ["illustrator", "editor", "casual_viewer"]
+ }
+}
